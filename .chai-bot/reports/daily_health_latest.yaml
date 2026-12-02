@@ -1,5 +1,5 @@
 report_date: '2026-12-02'
-generated_at: '2026-12-02T15:23:50Z'
+generated_at: '2026-12-02T15:53:19Z'
 overall_pass_rate: -1
 gating_pass_rate: 80
 non_gating_pass_rate: -1
@@ -915,10 +915,10 @@ categories:
     failure_classification: Env/config issue
     consecutive_failures: 0
     failing_tests:
-    - blocked_secret_collection
-    failure_summary: CI stopped before test execution because secret collection was blocked.
-    diagnosis: Prow records `blocked_secret_collection` during setup; no test steps ran. No build-farm outage overlapped the
-      build10 run. The latest job run passed, so there is no active consecutive-failure streak.
+    - 'CI setup: secret collection'
+    failure_summary: Secret collection was blocked during CI setup, so the run stopped before any test ran.
+    diagnosis: Public Prow logs show the run aborting in setup when secret collection was blocked; no test steps executed,
+      so the result carries no product or test signal. No collection name or cluster address is recorded.
     team:
       id: 97412673-7d28-430b-bdee-ce3d1eb702b2
       name: ROSA CI
@@ -942,10 +942,10 @@ categories:
     consecutive_failures: 1
     failing_tests:
     - rosa-sts-account-roles-create
-    failure_summary: The STS account-role setup pod was evicted for node memory pressure; follow-on cleanup steps lacked cluster
-      metadata.
-    diagnosis: Prow log reports a low-memory node eviction during `rosa-sts-account-roles-create`; later cleanup steps lacked
-      cluster metadata. No SHIP build-farm outage overlapped this build10 run.
+    failure_summary: The CI step pod was evicted under node memory pressure before the test workflow could complete.
+    diagnosis: Public Prow logs show the account-roles setup step pod being evicted for node memory pressure, so the run ended
+      on an infrastructure condition rather than a test assertion. The follow-on cleanup steps then had no cluster metadata
+      to act on.
     team:
       id: 97412673-7d28-430b-bdee-ce3d1eb702b2
       name: ROSA CI
@@ -1276,11 +1276,13 @@ categories:
     failure_classification: Test bug
     consecutive_failures: 0
     failing_tests:
-    - 4-19-gap-analysis
-    failure_summary: GA resolver rejected a non-numeric `ga_dates` key before the test ran.
-    diagnosis: The latest failure reported `ga_dates holds 20 key(s), at least one of which is not a numeric version`. The
-      same parser error appears in all five selected nightly jobs. PR https://github.com/openshift-online/rosa-gap-analysis/pull/106
-      is merged; the latest recorded failure predates that fix and the job has no active failure streak.
+    - GA version resolution
+    failure_summary: The gap-analysis step aborted during GA version resolution because the Sippy `ga_dates` response carried
+      a non-numeric version key.
+    diagnosis: Public JUnit for the 2026-11-30 failure shows the `gap-analysis` step aborting in GA version resolution on
+      a non-numeric version key in the Sippy `ga_dates` response, before any gap comparison ran. The parser fix is public
+      in rosa-gap-analysis commit 3188df791ca89de958398354ec0c6629277155d7; the recorded failure predates that fix and the
+      current history shows no active failure streak.
     team:
       id: 97412673-7d28-430b-bdee-ce3d1eb702b2
       name: ROSA CI
@@ -1303,11 +1305,13 @@ categories:
     failure_classification: Test bug
     consecutive_failures: 0
     failing_tests:
-    - 4-20-gap-analysis
-    failure_summary: GA resolver rejected a non-numeric `ga_dates` key before the test ran.
-    diagnosis: The latest failure reported `ga_dates holds 20 key(s), at least one of which is not a numeric version`. The
-      same parser error appears in all five selected nightly jobs. PR https://github.com/openshift-online/rosa-gap-analysis/pull/106
-      is merged; the latest recorded failure predates that fix and the job has no active failure streak.
+    - GA version resolution
+    failure_summary: The gap-analysis step aborted during GA version resolution because the Sippy `ga_dates` response carried
+      a non-numeric version key.
+    diagnosis: Public JUnit for the 2026-11-30 failure shows the `gap-analysis` step aborting in GA version resolution on
+      a non-numeric version key in the Sippy `ga_dates` response, before any gap comparison ran. The parser fix is public
+      in rosa-gap-analysis commit 3188df791ca89de958398354ec0c6629277155d7; the recorded failure predates that fix and the
+      current history shows no active failure streak.
     team:
       id: 97412673-7d28-430b-bdee-ce3d1eb702b2
       name: ROSA CI
@@ -2492,14 +2496,18 @@ categories:
     pass_rate: 33
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-production-ocm-fvt-periodic-cs-rosa-hcp-ad-production-main/2127236407662481408
     last_failure_date: '2026-11-30'
-    failure_classification: Product bug
+    failure_classification: Env/config issue
     consecutive_failures: 1
     failing_tests:
     - HCP node-pool CREATE workload-type validation
     - HCP node-pool PATCH workload-type validation
-    failure_summary: HCP AD tests expected rejection of `workload-type=container`, but the API returned no error.
-    diagnosis: Both Day2CH cases failed on the same expected-error mismatch. No `cs-telemetry` artifact was found; the service
-      contract for this value was not independently verified, so no new fix was selected.
+    failure_summary: The negative create and PATCH cases for an unsupported `workload-type` value expected the service to
+      return an error, but no error was returned in production.
+    diagnosis: Public JUnit shows both negative node-pool cases for `workload-type=container` asserting a rejection that did
+      not occur. The public PR https://github.com/openshift-online/rosa-backend-tests/pull/490 is merged, and its public description
+      states that these negative cases are excluded from production runs until the service-side validation rolls out there,
+      so this is an environment/configuration gap rather than a test or product defect. A public Prow artifact search found
+      no `cs-telemetry` artifact for this job.
     team:
       id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
       name: ROSA Cluster Service Focaccia
@@ -3417,15 +3425,17 @@ categories:
     pass_rate: 0
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-4.20-e2e-rosa-hcp-ovn/2127943514623840256
     last_failure_date: '2026-12-02'
-    failure_classification: Product bug
+    failure_classification: Resilience / de-flake
     consecutive_failures: 19
     failing_tests:
     - SidecarContainers restartable-init readiness during termination
-    - Skipped annotations present
-    failure_summary: SidecarContainers readiness timed out; a skipped-annotations check also failed.
-    diagnosis: JUnit reports `timeout to wait pod status ready` for the SidecarContainers conformance case and a separate
-      skipped-annotations assertion for disconnected OLM cases. No build-farm outage overlapped the build03 run; component
-      ownership/root cause remains unconfirmed.
+    - Skipped-annotations monitor check
+    failure_summary: A pod-readiness wait timed out in the restartable-init sidecar case, and a skipped-annotations monitor
+      check also failed.
+    diagnosis: Public JUnit records a readiness wait that timed out for the restartable-init sidecar conformance case and
+      a separate skipped-annotations monitor result. The timeout signature is classified as resilience / de-flake rather than
+      a confirmed defect. This version's signature differs from the other hcp-conformance versions, so no shared root cause
+      is claimed.
     team:
       id: 97412673-7d28-430b-bdee-ce3d1eb702b2
       name: ROSA CI
@@ -3448,11 +3458,14 @@ categories:
     failure_classification: Product bug
     consecutive_failures: 12
     failing_tests:
-    - Services fallback to terminating endpoints with internalTrafficPolicy=Cluster
     - Control-plane pods must not use best-effort QoS
-    failure_summary: Service endpoint-fallback and control-plane QoS conformance checks failed.
-    diagnosis: JUnit shows the Services fallback case ended with curl exit code 7 and a separate assertion found one control-plane
-      pod in best-effort QoS. No build-farm outage overlapped the build03 run.
+    - Services fallback to terminating endpoints with internalTrafficPolicy=Cluster
+    failure_summary: A control-plane pod was found in best-effort QoS, and a separate terminating-endpoint fallback case ended
+      when its probe was terminated.
+    diagnosis: Public JUnit shows a conformance assertion finding a control-plane pod running with best-effort QoS; that observed
+      violation is the signature classified as a product bug. The services fallback-to-terminating-endpoints case, whose curl
+      probe terminated, is a separate and distinct result. This version's signature differs from the other hcp-conformance
+      versions, so no shared root cause is claimed.
     team:
       id: 97412673-7d28-430b-bdee-ce3d1eb702b2
       name: ROSA CI
@@ -3472,17 +3485,19 @@ categories:
     pass_rate: 71
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-4.22-e2e-rosa-hcp-ovn/2127928497572679680
     last_failure_date: '2026-12-02'
-    failure_classification: Env/config issue
+    failure_classification: Resilience / de-flake
     consecutive_failures: 1
     failing_tests:
     - CSI Mock PVC filesystem resize
     - Local dir-link volume test
     - Local dir volumeMode test
     - NFS single-PV write access
-    failure_summary: Storage conformance run had a CSI resize-wait error, two interrupted local-volume tests, and an NFS pod-read
-      error.
-    diagnosis: JUnit records an error waiting for PVC filesystem resize, two `Interrupted by User` local-volume results, and
-      an API `unknown` response reading the NFS server pod. No build-farm outage overlapped build03; the common cause is unconfirmed.
+    failure_summary: A CSI volume-resize wait passed its deadline, and further local-volume and NFS storage cases were interrupted
+      or could not be read.
+    diagnosis: Public JUnit records a deadline reached while waiting for a CSI mock PVC filesystem resize, two local-volume
+      cases ending as interrupted, and a failed read against the NFS server pod. The resize-deadline and interrupted-run signatures
+      are classified as resilience / de-flake rather than a confirmed defect. This version's signature differs from the other
+      hcp-conformance versions, so no shared root cause is claimed.
     team:
       id: 97412673-7d28-430b-bdee-ce3d1eb702b2
       name: ROSA CI
@@ -3509,11 +3524,12 @@ categories:
     - CSI hostpath RoleBinding creation
     - csi-hostpath subPath log retrieval
     - UserDefinedPrimaryNetworks L2 isolation
-    failure_summary: 'Four blocking conformance failures: three API/connection or object-read errors and one UDN isolation
-      assertion; ten other failures were informing.'
-    diagnosis: 'JUnit reports `http2: client connection lost` for resize and CSI RoleBinding creation, an API `unknown` response
-      while reading pod logs, and one UDN isolation assertion. No build-farm outage overlapped the build03 run; the distinct
-      failures do not establish one shared cause.'
+    failure_summary: Several API operations failed with HTTP/2 connection loss, and a separate network-segmentation assertion
+      also failed.
+    diagnosis: Public JUnit shows HTTP/2 client connection-loss errors across the in-place pod resize and CSI hostpath cases,
+      plus a failed API read while retrieving pod logs; the classification applies to those connection failures. The user-defined
+      primary network L2 isolation assertion is a separate, distinct failure. This version's signature differs from the other
+      hcp-conformance versions, so no shared root cause is claimed.
     team:
       id: 97412673-7d28-430b-bdee-ce3d1eb702b2
       name: ROSA CI
@@ -3540,11 +3556,12 @@ categories:
     - DeploymentConfig image-change trigger latestVersion
     - GatewayAPIController GIE/inferencePool
     - Conformance mass-failure threshold
-    failure_summary: Eight blocking and 17 informing JUnit failures. Five AWS NLB security-group cases could not locate the
-      expected VPC tag; separate DeploymentConfig and GatewayAPI assertions also failed.
-    diagnosis: JUnit shows five `IngressControllerLBSecurityGroupsAWS` cases failing VPC lookup, plus DeploymentConfig and
-      GatewayAPI failures and the suite mass-failure threshold. No cluster-tag value is included. No build-farm outage overlapped
-      the build03 run; no single shared cause is established.
+    failure_summary: Five AWS network-load-balancer security-group cases failed because the lookup for the expected VPC tag
+      matched no VPC; other distinct test failures also occurred.
+    diagnosis: Public JUnit shows the AWS network-load-balancer security-group cases failing repeatedly because the lookup
+      for the expected VPC tag matched no VPC, which is the signature classified here. The DeploymentConfig image-change and
+      Gateway API controller failures and the suite mass-failure threshold are distinct results. No tag or VPC values are
+      recorded. This version's signature differs from the other hcp-conformance versions, so no shared root cause is claimed.
     team:
       id: 97412673-7d28-430b-bdee-ce3d1eb702b2
       name: ROSA CI
@@ -3728,10 +3745,12 @@ categories:
     failure_classification: Test bug
     consecutive_failures: 3
     failing_tests:
-    - node-pool upgrade-policy test (ID 67414)
+    - node-pool upgrade-policy test (ID 67414, test_rosacli_node_pool.go:674)
     failure_summary: The node-pool upgrade-policy E2E test panicked with a nil-pointer dereference.
-    diagnosis: 'JUnit reports `runtime error: invalid memory address or nil pointer dereference` in the node-pool upgrade-policy
-      test. Existing openshift/rosa#3742 changes version-pair selection in this spec; no duplicate PR was opened.'
+    diagnosis: Public JUnit shows a nil-pointer dereference panic in the node-pool upgrade-policy test at test_rosacli_node_pool.go:674.
+      The open public PR https://github.com/openshift/rosa/pull/3742 reworks that spec's version-pair selection so that a
+      missing prior version is no longer dereferenced. The same panic signature appears in the other HCP CLI jobs in this
+      category; no duplicate fix PR was opened.
     team:
       id: a23288d3-e663-4c68-8580-ce719fc78cfc
       name: ROSA CLI/Terraform
@@ -3755,10 +3774,12 @@ categories:
     failure_classification: Test bug
     consecutive_failures: 8
     failing_tests:
-    - node-pool upgrade-policy test (ID 67414)
+    - node-pool upgrade-policy test (ID 67414, test_rosacli_node_pool.go:674)
     failure_summary: The node-pool upgrade-policy E2E test panicked with a nil-pointer dereference.
-    diagnosis: 'JUnit reports `runtime error: invalid memory address or nil pointer dereference` in the node-pool upgrade-policy
-      test. Existing openshift/rosa#3742 changes version-pair selection in this spec; no duplicate PR was opened.'
+    diagnosis: Public JUnit shows a nil-pointer dereference panic in the node-pool upgrade-policy test at test_rosacli_node_pool.go:674.
+      The open public PR https://github.com/openshift/rosa/pull/3742 reworks that spec's version-pair selection so that a
+      missing prior version is no longer dereferenced. The same panic signature appears in the other HCP CLI jobs in this
+      category; no duplicate fix PR was opened.
     team:
       id: a23288d3-e663-4c68-8580-ce719fc78cfc
       name: ROSA CLI/Terraform
@@ -3807,14 +3828,15 @@ categories:
     failure_classification: Test bug
     consecutive_failures: 12
     failing_tests:
-    - node-pool upgrade-policy test (ID 67414)
+    - node-pool upgrade-policy test (ID 67414, test_rosacli_node_pool.go:674)
     - HCP day-2 AWS tags cluster-tag update wait
     - HCP day-2 AWS tags pool-tag update wait
-    failure_summary: The node-pool upgrade-policy test panicked; two AWS-tag tests also timed out waiting for a fixed-size
-      node pool.
-    diagnosis: JUnit reports a nil-pointer panic in the node-pool upgrade-policy test and two `context deadline exceeded`
-      waits for a node pool to reach one replica. Existing openshift/rosa#3742 addresses the node-pool version-pair selection
-      path; the tag-wait cause remains unconfirmed.
+    failure_summary: The node-pool upgrade-policy test panicked with a nil-pointer dereference; two tag-pool scale waits also
+      timed out.
+    diagnosis: Public JUnit shows a nil-pointer dereference panic in the node-pool upgrade-policy test at test_rosacli_node_pool.go:674.
+      The open public PR https://github.com/openshift/rosa/pull/3742 reworks that spec's version-pair selection so that a
+      missing prior version is no longer dereferenced. Two tag-pool scale waits also timed out in this run; they are recorded
+      as distinct symptoms and are not treated as the panic's cause.
     team:
       id: a23288d3-e663-4c68-8580-ce719fc78cfc
       name: ROSA CLI/Terraform
@@ -3838,10 +3860,12 @@ categories:
     failure_classification: Test bug
     consecutive_failures: 10
     failing_tests:
-    - node-pool upgrade-policy test (ID 67414)
+    - node-pool upgrade-policy test (ID 67414, test_rosacli_node_pool.go:674)
     failure_summary: The node-pool upgrade-policy E2E test panicked with a nil-pointer dereference.
-    diagnosis: 'JUnit reports `runtime error: invalid memory address or nil pointer dereference` in the node-pool upgrade-policy
-      test. Existing openshift/rosa#3742 changes version-pair selection in this spec; no duplicate PR was opened.'
+    diagnosis: Public JUnit shows a nil-pointer dereference panic in the node-pool upgrade-policy test at test_rosacli_node_pool.go:674.
+      The open public PR https://github.com/openshift/rosa/pull/3742 reworks that spec's version-pair selection so that a
+      missing prior version is no longer dereferenced. The same panic signature appears in the other HCP CLI jobs in this
+      category; no duplicate fix PR was opened.
     team:
       id: a23288d3-e663-4c68-8580-ce719fc78cfc
       name: ROSA CLI/Terraform
@@ -3862,11 +3886,17 @@ categories:
     pass_rate: 0
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-rosa-master-e2e-rosa-hcp-shared-vpc-f3/2127553696580505600
     last_failure_date: '2026-12-01'
-    failure_classification: ''
+    failure_classification: Test bug
     consecutive_failures: 16
-    failing_tests: []
-    failure_summary: ''
-    diagnosis: ''
+    failing_tests:
+    - node-pool upgrade-policy test (ID 67414, test_rosacli_node_pool.go:674)
+    - service request rate-limited (HTTP 429)
+    failure_summary: The node-pool upgrade-policy test panicked with a nil-pointer dereference; a separate service call in
+      the run returned an HTTP 429 rate-limit response.
+    diagnosis: Public JUnit shows a nil-pointer dereference panic in the node-pool upgrade-policy test at test_rosacli_node_pool.go:674.
+      The open public PR https://github.com/openshift/rosa/pull/3742 reworks that spec's version-pair selection so that a
+      missing prior version is no longer dereferenced. A separate HTTP 429 rate-limit response was also observed in this run;
+      it is recorded as a distinct symptom and is not treated as the panic's cause.
     team:
       id: a23288d3-e663-4c68-8580-ce719fc78cfc
       name: ROSA CLI/Terraform
