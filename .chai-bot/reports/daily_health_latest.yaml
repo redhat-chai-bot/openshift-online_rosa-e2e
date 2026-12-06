@@ -1,5 +1,5 @@
 report_date: '2026-12-06'
-generated_at: '2026-12-06T15:30:39Z'
+generated_at: '2026-12-06T16:06:03Z'
 overall_pass_rate: -1
 gating_pass_rate: 63
 non_gating_pass_rate: -1
@@ -635,9 +635,7 @@ categories:
     last_failure_date: '2026-12-05'
     failure_classification: ''
     consecutive_failures: 0
-    failing_tests:
-    - rosa-cluster-provision
-    - rosa-cluster-wait-ready-cluster
+    failing_tests: []
     failure_summary: ''
     diagnosis: ''
     team: &id003
@@ -659,9 +657,7 @@ categories:
     last_failure_date: '2026-12-05'
     failure_classification: ''
     consecutive_failures: 0
-    failing_tests:
-    - rosa-cluster-provision
-    - rosa-cluster-wait-ready-cluster
+    failing_tests: []
     failure_summary: ''
     diagnosis: ''
     team: *id003
@@ -679,9 +675,7 @@ categories:
     last_failure_date: '2026-12-05'
     failure_classification: ''
     consecutive_failures: 0
-    failing_tests:
-    - rosa-cluster-provision
-    - rosa-cluster-wait-ready-cluster
+    failing_tests: []
     failure_summary: ''
     diagnosis: ''
     team: *id003
@@ -699,9 +693,7 @@ categories:
     last_failure_date: '2026-12-05'
     failure_classification: ''
     consecutive_failures: 0
-    failing_tests:
-    - rosa-cluster-provision
-    - rosa-cluster-wait-ready-cluster
+    failing_tests: []
     failure_summary: ''
     diagnosis: ''
     team: *id003
@@ -719,9 +711,7 @@ categories:
     last_failure_date: '2026-12-06'
     failure_classification: ''
     consecutive_failures: 3
-    failing_tests:
-    - rosa-cluster-provision
-    - rosa-cluster-wait-ready-hosted-cp
+    failing_tests: []
     failure_summary: ''
     diagnosis: ''
     team: *id003
@@ -1803,8 +1793,7 @@ categories:
     last_failure_date: '2026-12-06'
     failure_classification: ''
     consecutive_failures: 2
-    failing_tests:
-    - rosa-e2e-ocm-fvt
+    failing_tests: []
     failure_summary: ''
     diagnosis: ''
     team: &id014
@@ -1830,8 +1819,7 @@ categories:
     last_failure_date: '2026-12-06'
     failure_classification: ''
     consecutive_failures: 4
-    failing_tests:
-    - rosa-e2e-ocm-fvt
+    failing_tests: []
     failure_summary: ''
     diagnosis: ''
     team: *id014
@@ -1849,8 +1837,7 @@ categories:
     last_failure_date: '2026-12-06'
     failure_classification: ''
     consecutive_failures: 4
-    failing_tests:
-    - rosa-e2e-ocm-fvt
+    failing_tests: []
     failure_summary: ''
     diagnosis: ''
     team: *id014
@@ -1868,8 +1855,7 @@ categories:
     last_failure_date: '2026-12-06'
     failure_classification: ''
     consecutive_failures: 4
-    failing_tests:
-    - rosa-e2e-ocm-fvt
+    failing_tests: []
     failure_summary: ''
     diagnosis: ''
     team: *id014
@@ -1887,8 +1873,7 @@ categories:
     last_failure_date: '2026-12-06'
     failure_classification: ''
     consecutive_failures: 4
-    failing_tests:
-    - rosa-e2e-ocm-fvt
+    failing_tests: []
     failure_summary: ''
     diagnosis: ''
     team: *id014
@@ -1906,8 +1891,7 @@ categories:
     last_failure_date: '2026-12-06'
     failure_classification: ''
     consecutive_failures: 4
-    failing_tests:
-    - rosa-e2e-ocm-fvt
+    failing_tests: []
     failure_summary: ''
     diagnosis: ''
     team: *id014
@@ -1925,8 +1909,7 @@ categories:
     last_failure_date: '2026-12-06'
     failure_classification: ''
     consecutive_failures: 20
-    failing_tests:
-    - rosa-e2e-ocm-fvt
+    failing_tests: []
     failure_summary: ''
     diagnosis: ''
     team: *id014
@@ -2596,8 +2579,7 @@ categories:
     last_failure_date: '2026-12-03'
     failure_classification: ''
     consecutive_failures: 1
-    failing_tests:
-    - rosa-e2e-ocm-fvt-longrunning
+    failing_tests: []
     failure_summary: ''
     diagnosis: ''
     team: *id026
@@ -2615,8 +2597,7 @@ categories:
     last_failure_date: '2026-12-02'
     failure_classification: ''
     consecutive_failures: 1
-    failing_tests:
-    - rosa-e2e-ocm-fvt-longrunning
+    failing_tests: []
     failure_summary: ''
     diagnosis: ''
     team: *id026
