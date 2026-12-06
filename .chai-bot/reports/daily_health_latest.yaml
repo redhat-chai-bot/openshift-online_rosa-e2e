@@ -1,38 +1,39 @@
-report_date: '2026-12-05'
-generated_at: '2026-12-05T14:30:00Z'
+report_date: '2026-12-06'
+generated_at: '2026-12-06T15:30:39Z'
 overall_pass_rate: -1
-gating_pass_rate: 70
+gating_pass_rate: 63
 non_gating_pass_rate: -1
 format_violations: []
 job_registry_url: https://raw.githubusercontent.com/openshift-online/rosa-e2e/main/configs/generated/ci-status-jobs.yaml
 categories:
 - id: rosa-e2e-stg
   name: ROSA E2E STG
-  pass_rate: 80
+  pass_rate: 72
   trend: degrading
-  health: green
+  health: yellow
   jobs:
   - name: HCP 4.19
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-staging-stable-4-19
     gating: true
     informing: false
-    pass_count: 6
-    fail_count: 1
+    pass_count: 5
+    fail_count: 2
     total: 7
-    pass_rate: 86
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-staging-stable-4-19/2129040658793500672
-    last_failure_date: '2026-12-05'
+    pass_rate: 71
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-staging-stable-4-19/2129403069174124544
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 2
+    failing_tests:
+    - rosa-cluster-provision
     failure_summary: ''
     diagnosis: ''
-    team:
+    team: &id001
       id: 97412673-7d28-430b-bdee-ce3d1eb702b2
       name: ROSA CI
       slack_channel: wg-rosa-cicd
       slack_alias: rosa-release-assurance-team
-    labels:
+    labels: &id002
     - ci-failure
     - rosa-e2e
     components: []
@@ -40,73 +41,58 @@ categories:
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-staging-stable-4-20
     gating: true
     informing: false
-    pass_count: 6
-    fail_count: 1
+    pass_count: 5
+    fail_count: 2
     total: 7
-    pass_rate: 86
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-staging-stable-4-20/2129048366305251328
-    last_failure_date: '2026-12-05'
+    pass_rate: 71
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-staging-stable-4-20/2129410800161394688
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 2
+    failing_tests:
+    - rosa-cluster-provision
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: HCP 4.21
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-staging-stable-4-21
     gating: true
     informing: false
-    pass_count: 6
-    fail_count: 1
+    pass_count: 5
+    fail_count: 2
     total: 7
-    pass_rate: 86
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-staging-stable-4-21/2129055758497615872
-    last_failure_date: '2026-12-05'
+    pass_rate: 71
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-staging-stable-4-21/2129418167116632064
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 2
+    failing_tests:
+    - rosa-cluster-provision
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: HCP 4.22
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-staging-stable-4-22
     gating: true
     informing: false
-    pass_count: 6
-    fail_count: 1
+    pass_count: 5
+    fail_count: 2
     total: 7
-    pass_rate: 86
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-staging-stable-4-22/2129063720138051584
-    last_failure_date: '2026-12-05'
+    pass_rate: 71
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-staging-stable-4-22/2129426078962290688
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 2
+    failing_tests:
+    - rosa-cluster-provision
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: HCP 5.0
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-staging-stable-5-0
@@ -119,18 +105,13 @@ categories:
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-staging-stable-5-0/2129070841260937216
     last_failure_date: '2026-12-05'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 0
+    failing_tests:
+    - rosa-cluster-provision
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: HCP FIPS 4.19
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-fips-rosa-hcp-fips-e2e-staging-stable-4-19
@@ -147,14 +128,8 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: HCP FIPS 4.20
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-fips-rosa-hcp-fips-e2e-staging-stable-4-20
@@ -171,14 +146,8 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: HCP FIPS 4.21
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-fips-rosa-hcp-fips-e2e-staging-stable-4-21
@@ -192,17 +161,12 @@ categories:
     last_failure_date: '2026-11-30'
     failure_classification: ''
     consecutive_failures: 1
-    failing_tests: []
+    failing_tests:
+    - rosa-cluster-wait-ready-cluster
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: HCP FIPS 4.22
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-fips-rosa-hcp-fips-e2e-staging-stable-4-22
@@ -219,14 +183,8 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: HCP FIPS 5.0
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-fips-rosa-hcp-fips-e2e-staging-stable-5-0
@@ -240,17 +198,12 @@ categories:
     last_failure_date: '2026-11-30'
     failure_classification: ''
     consecutive_failures: 2
-    failing_tests: []
+    failing_tests:
+    - rosa-cluster-wait-ready-cluster
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: STS 4.19
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-classic-sts-e2e-staging-stable-4-19
@@ -263,42 +216,33 @@ categories:
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-classic-sts-e2e-staging-stable-4-19/2129085948560936960
     last_failure_date: '2026-12-05'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 0
+    failing_tests:
+    - rosa-cluster-provision
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: STS 4.20
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-classic-sts-e2e-staging-stable-4-20
     gating: true
     informing: false
-    pass_count: 6
-    fail_count: 1
+    pass_count: 5
+    fail_count: 2
     total: 7
-    pass_rate: 86
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-classic-sts-e2e-staging-stable-4-20/2129093630151888896
-    last_failure_date: '2026-12-05'
+    pass_rate: 71
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-classic-sts-e2e-staging-stable-4-20/2129456045779587072
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 2
+    failing_tests:
+    - rosa-conf-idp-htpasswd
+    - rosa-cluster-provision
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: STS 4.21
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-classic-sts-e2e-staging-stable-4-21
@@ -311,18 +255,13 @@ categories:
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-classic-sts-e2e-staging-stable-4-21/2129101042556604416
     last_failure_date: '2026-12-05'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 0
+    failing_tests:
+    - rosa-cluster-provision
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: STS 4.22
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-classic-sts-e2e-staging-stable-4-22
@@ -335,42 +274,34 @@ categories:
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-classic-sts-e2e-staging-stable-4-22/2129108718959202304
     last_failure_date: '2026-12-05'
     failure_classification: ''
-    consecutive_failures: 2
-    failing_tests: []
+    consecutive_failures: 0
+    failing_tests:
+    - rosa-cluster-provision
+    - rosa-cluster-deprovision
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: STS 5.0
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-classic-sts-e2e-staging-stable-5-0
     gating: true
     informing: false
-    pass_count: 6
-    fail_count: 1
+    pass_count: 5
+    fail_count: 2
     total: 7
-    pass_rate: 86
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-classic-sts-e2e-staging-stable-5-0/2129116171448881152
-    last_failure_date: '2026-12-05'
+    pass_rate: 71
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-classic-sts-e2e-staging-stable-5-0/2129478573407342592
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 2
+    failing_tests:
+    - rosa-cluster-wait-ready-cluster
+    - rosa-cluster-provision
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: STS FIPS 4.19
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-fips-rosa-classic-sts-fips-e2e-staging-stable-4-19
@@ -384,17 +315,12 @@ categories:
     last_failure_date: '2026-11-30'
     failure_classification: ''
     consecutive_failures: 1
-    failing_tests: []
+    failing_tests:
+    - rosa-cluster-wait-ready-cluster
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: STS FIPS 4.20
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-fips-rosa-classic-sts-fips-e2e-staging-stable-4-20
@@ -411,14 +337,8 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: STS FIPS 4.21
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-fips-rosa-classic-sts-fips-e2e-staging-stable-4-21
@@ -435,14 +355,8 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: STS FIPS 4.22
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-fips-rosa-classic-sts-fips-e2e-staging-stable-4-22
@@ -459,14 +373,8 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: STS FIPS 5.0
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-fips-rosa-classic-sts-fips-e2e-staging-stable-5-0
@@ -483,38 +391,27 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: OSD GCP 4.22
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-osd-gcp-e2e-staging-stable-4-22
     gating: true
     informing: false
-    pass_count: 6
-    fail_count: 1
+    pass_count: 5
+    fail_count: 2
     total: 7
-    pass_rate: 86
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-osd-gcp-e2e-staging-stable-4-22/2129116169775353856
-    last_failure_date: '2026-12-05'
+    pass_rate: 71
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-osd-gcp-e2e-staging-stable-4-22/2129478570886565888
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 2
+    failing_tests:
+    - osd-ccs-conf-idp-htpasswd-multi-users
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: OSD GCP FIPS 4.22
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-fips-osd-gcp-fips-e2e-staging-stable-4-22
@@ -528,17 +425,12 @@ categories:
     last_failure_date: '2026-11-30'
     failure_classification: ''
     consecutive_failures: 1
-    failing_tests: []
+    failing_tests:
+    - osd-ccs-cluster-provision-gcp
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: HCP Upgrade Y-3
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-upgrade-rosa-hcp-upgrade-staging-y-minus-3
@@ -552,17 +444,12 @@ categories:
     last_failure_date: '2026-12-04'
     failure_classification: ''
     consecutive_failures: 1
-    failing_tests: []
+    failing_tests:
+    - gather-must-gather
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: HCP Upgrade Y-2
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-upgrade-rosa-hcp-upgrade-staging-y-minus-2
@@ -579,14 +466,8 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: HCP Upgrade Y-1
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-upgrade-rosa-hcp-upgrade-staging-y-minus-1
@@ -603,14 +484,8 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: STS Upgrade Y-3
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-upgrade-rosa-classic-sts-upgrade-staging-y-minus-3
@@ -627,14 +502,8 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: STS Upgrade Y-2
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-upgrade-rosa-classic-sts-upgrade-staging-y-minus-2
@@ -651,38 +520,27 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: STS Upgrade Y-1
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-upgrade-rosa-classic-sts-upgrade-staging-y-minus-1
     gating: true
     informing: false
-    pass_count: 1
-    fail_count: 0
+    pass_count: 0
+    fail_count: 1
     total: 1
-    pass_rate: 100
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-upgrade-rosa-classic-sts-upgrade-staging-y-minus-1/2119248936156794880
-    last_failure_date: '2026-11-08'
+    pass_rate: 0
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-upgrade-rosa-classic-sts-upgrade-staging-y-minus-1/2129395718073356288
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 0
-    failing_tests: []
+    consecutive_failures: 1
+    failing_tests:
+    - rosa-cluster-provision
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: HCP Private
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-private-staging
@@ -696,17 +554,12 @@ categories:
     last_failure_date: '2026-12-04'
     failure_classification: ''
     consecutive_failures: 2
-    failing_tests: []
+    failing_tests:
+    - rosa-e2e-test
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: HCP PrivateLink Connectivity / MC Health
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-privatelink-connectivity-mc-health-staging
@@ -723,14 +576,8 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: STS PrivateLink
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-classic-sts-e2e-privatelink-staging
@@ -747,38 +594,28 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
   - name: HCP Hosted Operator Upgrade
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ho-upgrade-rosa-hcp-ho-upgrade-staging
     gating: false
     informing: false
-    pass_count: 5
-    fail_count: 2
+    pass_count: 4
+    fail_count: 3
     total: 7
-    pass_rate: 71
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ho-upgrade-rosa-hcp-ho-upgrade-staging/2129063713401999360
-    last_failure_date: '2026-12-05'
+    pass_rate: 57
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ho-upgrade-rosa-hcp-ho-upgrade-staging/2129426073929125888
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 2
-    failing_tests: []
+    consecutive_failures: 3
+    failing_tests:
+    - rosa-cluster-provision
+    - rosa-gap-analysis-critical-alerts
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id001
+    labels: *id002
     components: []
 - id: rosa-e2e-int
   name: ROSA E2E INT
@@ -797,11 +634,13 @@ categories:
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-integration-stable-4-20/2129123983830814720
     last_failure_date: '2026-12-05'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 0
+    failing_tests:
+    - rosa-cluster-provision
+    - rosa-cluster-wait-ready-cluster
     failure_summary: ''
     diagnosis: ''
-    team:
+    team: &id003
       id: 97412673-7d28-430b-bdee-ce3d1eb702b2
       name: ROSA CI
       slack_channel: wg-rosa-cicd
@@ -819,15 +658,13 @@ categories:
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-integration-stable-4-21/2129131250957422592
     last_failure_date: '2026-12-05'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 0
+    failing_tests:
+    - rosa-cluster-provision
+    - rosa-cluster-wait-ready-cluster
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id003
     labels: []
     components: []
   - name: HCP 4.22
@@ -841,15 +678,13 @@ categories:
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-integration-stable-4-22/2129138924952489984
     last_failure_date: '2026-12-05'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 0
+    failing_tests:
+    - rosa-cluster-provision
+    - rosa-cluster-wait-ready-cluster
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id003
     labels: []
     components: []
   - name: HCP 5.0
@@ -863,66 +698,63 @@ categories:
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-integration-stable-5-0/2129146362552389632
     last_failure_date: '2026-12-05'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 0
+    failing_tests:
+    - rosa-cluster-provision
+    - rosa-cluster-wait-ready-cluster
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id003
     labels: []
     components: []
   - name: HCP Hosted Operator Upgrade
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ho-upgrade-rosa-hcp-ho-upgrade-integration
     gating: false
     informing: true
-    pass_count: 5
-    fail_count: 2
+    pass_count: 4
+    fail_count: 3
     total: 7
-    pass_rate: 71
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ho-upgrade-rosa-hcp-ho-upgrade-integration/2129048357904060416
-    last_failure_date: '2026-12-05'
+    pass_rate: 57
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ho-upgrade-rosa-hcp-ho-upgrade-integration/2129410790095065088
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 2
-    failing_tests: []
+    consecutive_failures: 3
+    failing_tests:
+    - rosa-cluster-provision
+    - rosa-cluster-wait-ready-hosted-cp
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id003
     labels: []
     components: []
 - id: rosa-cx-e2e
   name: ROSA CX E2E
-  pass_rate: 67
-  trend: stable
+  pass_rate: 75
+  trend: improving
   health: yellow
   jobs:
   - name: HCP External OIDC
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-external-oidc-e2e-staging
     gating: false
     informing: false
-    pass_count: 4
-    fail_count: 3
+    pass_count: 5
+    fail_count: 2
     total: 7
-    pass_rate: 57
+    pass_rate: 71
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-external-oidc-e2e-staging/2129199301010657280
     last_failure_date: '2026-12-05'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 0
+    failing_tests:
+    - rosa-cluster-provision
     failure_summary: ''
     diagnosis: ''
-    team:
+    team: &id004
       id: 97412673-7d28-430b-bdee-ce3d1eb702b2
       name: ROSA CI
       slack_channel: wg-rosa-cicd
       slack_alias: rosa-release-assurance-team
-    labels:
+    labels: &id005
     - ci-failure
     - rosa-e2e
     components: []
@@ -938,17 +770,12 @@ categories:
     last_failure_date: '2026-11-30'
     failure_classification: ''
     consecutive_failures: 1
-    failing_tests: []
+    failing_tests:
+    - rosa-sts-account-roles-create
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id004
+    labels: *id005
     components: []
   - name: HCP KMS Encryption
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-kms-e2e-staging
@@ -965,14 +792,8 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id004
+    labels: *id005
     components: []
   - name: HCP Autoscaling
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-autoscaling-e2e-staging
@@ -989,14 +810,8 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id004
+    labels: *id005
     components: []
   - name: HCP Shared VPC
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-shared-vpc-e2e-staging
@@ -1013,14 +828,8 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id004
+    labels: *id005
     components: []
   - name: HCP Zero Egress
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-zero-egress-e2e-staging
@@ -1037,14 +846,8 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - rosa-e2e
+    team: *id004
+    labels: *id005
     components: []
 - id: capa-e2e-stg
   name: CAPA E2E STG
@@ -1064,18 +867,19 @@ categories:
     last_failure_date: '2026-12-04'
     failure_classification: ''
     consecutive_failures: 0
-    failing_tests: []
+    failing_tests:
+    - gather-audit-logs
     failure_summary: ''
     diagnosis: ''
-    team:
+    team: &id006
       id: 47afa339-b9ce-44bc-bd25-3e5b7e0808dd
       name: '[ROSA] CAPA'
       slack_channel: team-rosa-capa
       slack_alias: rosa-capa-team
-    labels:
+    labels: &id007
     - ci-failure
     - capa-e2e
-    components:
+    components: &id008
     - cluster-api-provider-aws
   - name: CAPA E2E Full Lifecycle
     prow_job: periodic-ci-openshift-online-rosa-e2e-main_capa-e2e-capa-e2e-full
@@ -1092,16 +896,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 47afa339-b9ce-44bc-bd25-3e5b7e0808dd
-      name: '[ROSA] CAPA'
-      slack_channel: team-rosa-capa
-      slack_alias: rosa-capa-team
-    labels:
-    - ci-failure
-    - capa-e2e
-    components:
-    - cluster-api-provider-aws
+    team: *id006
+    labels: *id007
+    components: *id008
   - name: CAPA E2E Smoke 4.21
     prow_job: periodic-ci-openshift-online-rosa-e2e-main_capa-e2e-capa-e2e-stable-4-21
     gating: false
@@ -1117,16 +914,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 47afa339-b9ce-44bc-bd25-3e5b7e0808dd
-      name: '[ROSA] CAPA'
-      slack_channel: team-rosa-capa
-      slack_alias: rosa-capa-team
-    labels:
-    - ci-failure
-    - capa-e2e
-    components:
-    - cluster-api-provider-aws
+    team: *id006
+    labels: *id007
+    components: *id008
   - name: CAPA E2E Full 4.21
     prow_job: periodic-ci-openshift-online-rosa-e2e-main_capa-e2e-capa-e2e-stable-4-21-full
     gating: false
@@ -1142,16 +932,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 47afa339-b9ce-44bc-bd25-3e5b7e0808dd
-      name: '[ROSA] CAPA'
-      slack_channel: team-rosa-capa
-      slack_alias: rosa-capa-team
-    labels:
-    - ci-failure
-    - capa-e2e
-    components:
-    - cluster-api-provider-aws
+    team: *id006
+    labels: *id007
+    components: *id008
   - name: CAPA E2E Smoke 4.22
     prow_job: periodic-ci-openshift-online-rosa-e2e-main_capa-e2e-capa-e2e-stable-4-22
     gating: false
@@ -1167,16 +950,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 47afa339-b9ce-44bc-bd25-3e5b7e0808dd
-      name: '[ROSA] CAPA'
-      slack_channel: team-rosa-capa
-      slack_alias: rosa-capa-team
-    labels:
-    - ci-failure
-    - capa-e2e
-    components:
-    - cluster-api-provider-aws
+    team: *id006
+    labels: *id007
+    components: *id008
   - name: CAPA E2E Full 4.22
     prow_job: periodic-ci-openshift-online-rosa-e2e-main_capa-e2e-capa-e2e-stable-4-22-full
     gating: false
@@ -1192,16 +968,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 47afa339-b9ce-44bc-bd25-3e5b7e0808dd
-      name: '[ROSA] CAPA'
-      slack_channel: team-rosa-capa
-      slack_alias: rosa-capa-team
-    labels:
-    - ci-failure
-    - capa-e2e
-    components:
-    - cluster-api-provider-aws
+    team: *id006
+    labels: *id007
+    components: *id008
   - name: CAPA E2E Smoke 5.0
     prow_job: periodic-ci-openshift-online-rosa-e2e-main_capa-e2e-capa-e2e-stable-5-0
     gating: false
@@ -1217,16 +986,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 47afa339-b9ce-44bc-bd25-3e5b7e0808dd
-      name: '[ROSA] CAPA'
-      slack_channel: team-rosa-capa
-      slack_alias: rosa-capa-team
-    labels:
-    - ci-failure
-    - capa-e2e
-    components:
-    - cluster-api-provider-aws
+    team: *id006
+    labels: *id007
+    components: *id008
   - name: CAPA E2E Full 5.0
     prow_job: periodic-ci-openshift-online-rosa-e2e-main_capa-e2e-capa-e2e-stable-5-0-full
     gating: false
@@ -1239,46 +1001,41 @@ categories:
     last_failure_date: '2026-12-03'
     failure_classification: ''
     consecutive_failures: 3
-    failing_tests: []
+    failing_tests:
+    - rosa-e2e-capa
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 47afa339-b9ce-44bc-bd25-3e5b7e0808dd
-      name: '[ROSA] CAPA'
-      slack_channel: team-rosa-capa
-      slack_alias: rosa-capa-team
-    labels:
-    - ci-failure
-    - capa-e2e
-    components:
-    - cluster-api-provider-aws
+    team: *id006
+    labels: *id007
+    components: *id008
 - id: rosa-gap-analysis
   name: GAP E2E
-  pass_rate: 69
+  pass_rate: 80
   trend: improving
-  health: yellow
+  health: green
   jobs:
   - name: GAP 4.19
     prow_job: periodic-ci-openshift-online-rosa-gap-analysis-main-periodics-nightly-4-19
     gating: false
     informing: false
-    pass_count: 4
-    fail_count: 3
+    pass_count: 5
+    fail_count: 2
     total: 7
-    pass_rate: 57
+    pass_rate: 71
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-gap-analysis-main-periodics-nightly-4-19/2129093634346192896
     last_failure_date: '2026-12-05'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 0
+    failing_tests:
+    - 4-19-gap-analysis
     failure_summary: ''
     diagnosis: ''
-    team:
+    team: &id009
       id: 97412673-7d28-430b-bdee-ce3d1eb702b2
       name: ROSA CI
       slack_channel: wg-rosa-cicd
       slack_alias: rosa-release-assurance-team
-    labels:
+    labels: &id010
     - ci-failure
     - gap-analysis
     components: []
@@ -1290,93 +1047,73 @@ categories:
     fail_count: 2
     total: 7
     pass_rate: 71
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-gap-analysis-main-periodics-nightly-4-20/2127289067866427392
-    last_failure_date: '2026-11-30'
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-gap-analysis-main-periodics-nightly-4-20/2129463468686839808
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 0
-    failing_tests: []
+    consecutive_failures: 1
+    failing_tests:
+    - 4-20-gap-analysis
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - gap-analysis
+    team: *id009
+    labels: *id010
     components: []
   - name: GAP 4.21
     prow_job: periodic-ci-openshift-online-rosa-gap-analysis-main-periodics-nightly-4-21
     gating: false
     informing: false
-    pass_count: 5
-    fail_count: 2
+    pass_count: 6
+    fail_count: 1
     total: 7
-    pass_rate: 71
+    pass_rate: 86
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-gap-analysis-main-periodics-nightly-4-21/2127296747628662784
     last_failure_date: '2026-11-30'
     failure_classification: ''
     consecutive_failures: 0
-    failing_tests: []
+    failing_tests:
+    - 4-21-gap-analysis
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - gap-analysis
+    team: *id009
+    labels: *id010
     components: []
   - name: GAP 4.22
     prow_job: periodic-ci-openshift-online-rosa-gap-analysis-main-periodics-nightly-4-22
     gating: false
     informing: false
-    pass_count: 5
-    fail_count: 2
+    pass_count: 6
+    fail_count: 1
     total: 7
-    pass_rate: 71
+    pass_rate: 86
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-gap-analysis-main-periodics-nightly-4-22/2127304188466565120
     last_failure_date: '2026-11-30'
     failure_classification: ''
     consecutive_failures: 0
-    failing_tests: []
+    failing_tests:
+    - 4-22-gap-analysis
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - gap-analysis
+    team: *id009
+    labels: *id010
     components: []
   - name: GAP 5.0
     prow_job: periodic-ci-openshift-online-rosa-gap-analysis-main-periodics-nightly-5-0
     gating: false
     informing: false
-    pass_count: 5
-    fail_count: 2
+    pass_count: 6
+    fail_count: 1
     total: 7
-    pass_rate: 71
+    pass_rate: 86
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-gap-analysis-main-periodics-nightly-5-0/2127312050534223872
     last_failure_date: '2026-11-30'
     failure_classification: ''
     consecutive_failures: 0
-    failing_tests: []
+    failing_tests:
+    - 5-0-gap-analysis
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - gap-analysis
+    team: *id009
+    labels: *id010
     components: []
 - id: ocm-fvt-hcp-stg
   name: OCM FVT HCP STG
@@ -1392,88 +1129,70 @@ categories:
     fail_count: 8
     total: 8
     pass_rate: 0
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-ad-staging-main/2129048361263697920
-    last_failure_date: '2026-12-05'
-    failure_classification: Env/config issue
-    consecutive_failures: 17
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-ad-staging-main/2129410795128229888
+    last_failure_date: '2026-12-06'
+    failure_classification: Product bug
+    consecutive_failures: 18
     failing_tests:
-    - HCP creation imdsv2 validation
-    - EUS channel EOL fake-HCP create
-    failure_summary: Two staging creates failed on role-account mismatch before the
-      expected validation checks.
-    diagnosis: The API returned a role/account mismatch error in both the imdsv2 negative
-      case and the EUS fake-HCP create. The first response masked the intended test
-      assertion; no cs-telemetry artifact was present.
-    team:
+    - 'Day1Post: EUS EOL service-log markers'
+    - 'Day2CH: cluster API DNS resolution'
+    failure_summary: FVT failures in EUS service-log markers and Day2 API access.
+    diagnosis: CI analysis found the EUS marker assertion failed and Day2CH could
+      not resolve the cluster API hostname after repeated attempts. A build07 run;
+      no overlapping build-farm outage record was identified for that sub-component.
+    team: &id011
       id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
       name: ROSA Cluster Service Focaccia
       slack_channel: rosa-coffee-focaccia
       slack_alias: team-rosa-coffee
-    labels:
+    labels: &id012
     - ci-failure
     - ocm-fvt
     - clusters-service
-    components:
+    components: &id013
     - clusters-service
   - name: HCP Adobe
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-adobe-staging-main
     gating: true
     informing: false
-    pass_count: 2
-    fail_count: 5
+    pass_count: 1
+    fail_count: 6
     total: 7
-    pass_rate: 29
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-adobe-staging-main/2129053204443303936
-    last_failure_date: '2026-12-05'
-    failure_classification: Env/config issue
-    consecutive_failures: 5
+    pass_rate: 14
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-adobe-staging-main/2129415609815928832
+    last_failure_date: '2026-12-06'
+    failure_classification: Product bug
+    consecutive_failures: 6
     failing_tests:
-    - HCP creation imdsv2 validation
-    - Create/edit nodepool with tags and autorepair
-    failure_summary: Staging HCP tests hit role/account mismatch and authorization
-      errors.
-    diagnosis: The run returned a role/account mismatch in the imdsv2 test and an
-      authorization denial while creating a node pool. cs-telemetry artifacts were
-      not present; no account identifiers are retained.
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    - 'Day1Post: IMDSv2 cluster creation'
+    - 'Day2CH: break-glass credential lifecycle'
+    failure_summary: IMDSv2 and break-glass credential checks failed.
+    diagnosis: The CI analysis reports failures in both test phases; cleanup also
+      logged a dependency violation. No causal request/response trace was found in
+      available telemetry.
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP AMD64
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-amd64-staging-main
     gating: true
     informing: false
-    pass_count: 2
-    fail_count: 5
+    pass_count: 1
+    fail_count: 6
     total: 7
-    pass_rate: 29
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-amd64-staging-main/2129043151019577344
-    last_failure_date: '2026-12-05'
-    failure_classification: Env/config issue
-    consecutive_failures: 5
+    pass_rate: 14
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-amd64-staging-main/2129405548053925888
+    last_failure_date: '2026-12-06'
+    failure_classification: Product bug
+    consecutive_failures: 6
     failing_tests:
-    - HCP creation imdsv2 validation
-    failure_summary: The imdsv2 validation case received an earlier role/account mismatch.
-    diagnosis: Day1Post returned a role/account mismatch instead of the expected validation
-      response; Day2CH passed. cs-telemetry artifacts were not present.
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    - 'Day1Post: IMDSv2 cluster creation'
+    failure_summary: Day1Post IMDSv2 validation check failed.
+    diagnosis: The CI analysis reports the IMDSv2 check failed while the Day2CH phase
+      passed. No specific CS request/response trace was found in available telemetry.
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP AMD64 Upgrade
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-amd64-upgrade-staging-main
     gating: true
@@ -1485,51 +1204,36 @@ categories:
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-amd64-upgrade-staging-main/2129073395650793472
     last_failure_date: '2026-12-05'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 0
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP ARM
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-arm-staging-main
     gating: true
     informing: false
-    pass_count: 2
-    fail_count: 5
+    pass_count: 1
+    fail_count: 6
     total: 7
-    pass_rate: 29
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-arm-staging-main/2129083403620847616
-    last_failure_date: '2026-12-05'
-    failure_classification: Env/config issue
-    consecutive_failures: 5
+    pass_rate: 14
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-arm-staging-main/2129445808980889600
+    last_failure_date: '2026-12-06'
+    failure_classification: Product bug
+    consecutive_failures: 6
     failing_tests:
-    - HCP creation imdsv2 validation
-    - Audit log forwarding
-    failure_summary: The run showed role/account mismatch and STS authorization failures.
-    diagnosis: The imdsv2 case returned a role/account mismatch and audit-log forwarding
-      failed to assume its role; API timeouts also occurred. cs-telemetry artifacts
-      were not present.
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    - 'Day1Post: IMDSv2 cluster creation'
+    - 'Day2CH: audit-log-forwarding update'
+    failure_summary: IMDSv2 and audit-log-forwarding checks failed; Day2 API access
+      also timed out.
+    diagnosis: The CI analysis reports test-level failures in Day1Post and Day2CH
+      plus context-deadline errors; telemetry did not identify a causal request/response.
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Autonode
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-autonode-staging-main
     gating: true
@@ -1542,20 +1246,13 @@ categories:
     last_failure_date: '2026-12-02'
     failure_classification: ''
     consecutive_failures: 0
-    failing_tests: []
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP E2E
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-hcp-e2e-staging-main
     gating: true
@@ -1571,69 +1268,47 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP PL
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-pl-staging-main
     gating: true
     informing: false
-    pass_count: 2
-    fail_count: 5
+    pass_count: 1
+    fail_count: 6
     total: 7
-    pass_rate: 29
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-pl-staging-main/2129068303937703936
-    last_failure_date: '2026-12-05'
+    pass_rate: 14
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-pl-staging-main/2129430709415186432
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 5
-    failing_tests: []
+    consecutive_failures: 6
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Shared VPC
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-shared-vpc-staging-main
     gating: true
     informing: false
-    pass_count: 2
-    fail_count: 5
+    pass_count: 1
+    fail_count: 6
     total: 7
-    pass_rate: 29
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-shared-vpc-staging-main/2129063718703599616
-    last_failure_date: '2026-12-05'
+    pass_rate: 14
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-shared-vpc-staging-main/2129426077292957696
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 5
-    failing_tests: []
+    consecutive_failures: 6
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Upgrade
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-upgrade-staging-main
     gating: true
@@ -1649,43 +1324,28 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Y-Upgrade
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-y-upgrade-staging-main
     gating: true
     informing: false
-    pass_count: 4
-    fail_count: 3
+    pass_count: 3
+    fail_count: 4
     total: 7
-    pass_rate: 57
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-y-upgrade-staging-main/2129033328953659392
-    last_failure_date: '2026-12-05'
+    pass_rate: 43
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-y-upgrade-staging-main/2129395711370858496
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 3
-    failing_tests: []
+    consecutive_failures: 4
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP n-X Y-Upgrade
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-nx-y-upgrade-staging-main
     gating: false
@@ -1700,77 +1360,52 @@ categories:
     consecutive_failures: 0
     failing_tests: []
     failure_summary: ''
-    diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    diagnosis: 'History unavailable for current and previous windows: HTTP 500 on
+      page 0.'
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Zero Egress
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-zero-egress-staging-main
     gating: true
     informing: false
-    pass_count: 1
-    fail_count: 6
+    pass_count: 0
+    fail_count: 7
     total: 7
-    pass_rate: 14
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-zero-egress-staging-main/2129088436936642560
-    last_failure_date: '2026-12-05'
-    failure_classification: Env/config issue
-    consecutive_failures: 6
+    pass_rate: 0
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-zero-egress-staging-main/2129450842233769984
+    last_failure_date: '2026-12-06'
+    failure_classification: Product bug
+    consecutive_failures: 7
     failing_tests:
-    - HCP creation imdsv2 validation
-    - Audit log forwarding
-    - Zero egress External DNS Operator
-    failure_summary: Staging run had role/IAM errors plus an External DNS operator
-      readiness timeout.
-    diagnosis: The run showed the same role/account mismatch and an STS AssumeRoleWithWebIdentity
-      authorization failure; the External DNS operator remained Installing and unavailable
-      after 10 minutes with restarts. cs-telemetry artifacts were present for this
-      run; operator cause remains undetermined.
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    - 'Day1Post: IMDSv2 cluster creation'
+    - 'Day2CH: audit-log-forwarding update'
+    failure_summary: FVT failures in IMDSv2 handling and audit-log-forwarding update.
+    diagnosis: The CI analysis identifies two failed checks. `cs-telemetry` artifacts
+      were present, but the expert found no request/response trace that explains either
+      failure.
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Zero Egress Upgrade
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-zero-egress-upgrade-staging-main
     gating: true
     informing: false
-    pass_count: 6
-    fail_count: 1
+    pass_count: 5
+    fail_count: 2
     total: 7
-    pass_rate: 86
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-zero-egress-upgrade-staging-main/2129058237595521024
-    last_failure_date: '2026-12-05'
+    pass_rate: 71
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-zero-egress-upgrade-staging-main/2129420643064614912
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 2
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Access Request
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-access-request-staging-main
     gating: true
@@ -1783,20 +1418,13 @@ categories:
     last_failure_date: '2026-12-04'
     failure_classification: ''
     consecutive_failures: 0
-    failing_tests: []
+    failing_tests:
+    - rosa-e2e-ocm-fvt-prepare
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Sanity
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-sanity-staging-main
     gating: true
@@ -1812,17 +1440,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Sanity Jira
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-sanity-jira-staging-main
     gating: false
@@ -1838,17 +1458,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Access Request OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-acc-req-ocp5-lt-rc-staging-main
     gating: true
@@ -1864,17 +1476,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP AD OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-ad-ocp5-latest-rc-staging-main
     gating: true
@@ -1890,17 +1494,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Adobe OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-adobe-ocp5-lt-rc-staging-main
     gating: true
@@ -1916,17 +1512,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP AMD64 OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-amd64-ocp5-lt-rc-staging-main
     gating: true
@@ -1942,17 +1530,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP AMD64 Upgrade OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-amd64-upg-ocp5-ltrc-staging-main
     gating: true
@@ -1968,17 +1548,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP ARM OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-arm-ocp5-latest-rc-staging-main
     gating: true
@@ -1994,17 +1566,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Autonode OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-autonode-ocp5-lt-rc-staging-main
     gating: true
@@ -2020,17 +1584,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP E2E OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-hcp-e2e-ocp5-latest-rc-staging-main
     gating: true
@@ -2046,17 +1602,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP n-X Y-Upgrade OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-nx-y-upg-ocp5-lt-rc-staging-main
     gating: true
@@ -2072,17 +1620,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP PL OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-pl-ocp5-latest-rc-staging-main
     gating: true
@@ -2098,17 +1638,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Sanity OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-sanity-ocp5-latest-rc-staging-main
     gating: true
@@ -2124,17 +1656,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Sanity Jira OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-sanity-jira-ocp5-staging-main
     gating: false
@@ -2150,17 +1674,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Resource Cleaner OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-ocp5-resource-cleaner
     gating: false
@@ -2176,17 +1692,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Shared VPC OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-shvpc-ocp5-lt-rc-staging-main
     gating: true
@@ -2202,17 +1710,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Upgrade OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-upg-ocp5-latest-rc-staging-main
     gating: true
@@ -2228,17 +1728,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Y-Upgrade OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-y-upg-ocp5-lt-rc-staging-main
     gating: true
@@ -2254,17 +1746,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Zero Egress OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-zero-egr-ocp5-lt-rc-staging-main
     gating: true
@@ -2280,17 +1764,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
   - name: HCP Zero Egress Upgrade OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-staging-ocm-fvt-periodic-cs-rosa-hcp-z-egr-upg-ocp5-ltrc-staging-main
     gating: true
@@ -2306,17 +1782,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id011
+    labels: *id012
+    components: *id013
 - id: ocm-fvt-hcp-int
   name: OCM FVT HCP INT
   pass_rate: null
@@ -2327,158 +1795,124 @@ categories:
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-autonode-integration-main
     gating: false
     informing: true
-    pass_count: 6
-    fail_count: 1
+    pass_count: 5
+    fail_count: 2
     total: 7
-    pass_rate: 86
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-autonode-integration-main/2129123968722931712
-    last_failure_date: '2026-12-05'
+    pass_rate: 71
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-autonode-integration-main/2129486417221390336
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 2
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
+    team: &id014
       id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
       name: ROSA Cluster Service Focaccia
       slack_channel: rosa-coffee-focaccia
       slack_alias: team-rosa-coffee
-    labels:
+    labels: &id015
     - ci-failure
     - ocm-fvt
     - clusters-service
-    components:
+    components: &id016
     - clusters-service
   - name: HCP Backup Restore
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-backup-rest-integration-main
     gating: false
     informing: true
-    pass_count: 4
-    fail_count: 3
+    pass_count: 3
+    fail_count: 4
     total: 7
-    pass_rate: 57
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-backup-rest-integration-main/2129123977962983424
-    last_failure_date: '2026-12-05'
+    pass_rate: 43
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-backup-rest-integration-main/2129486427690373120
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 3
-    failing_tests: []
+    consecutive_failures: 4
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id014
+    labels: *id015
+    components: *id016
   - name: HCP Backup Scale
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-backup-scale-integration-main
     gating: false
     informing: true
-    pass_count: 4
-    fail_count: 3
+    pass_count: 3
+    fail_count: 4
     total: 7
-    pass_rate: 57
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-backup-scale-integration-main/2129123980466982912
-    last_failure_date: '2026-12-05'
+    pass_rate: 43
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-backup-scale-integration-main/2129486430206955520
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 3
-    failing_tests: []
+    consecutive_failures: 4
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id014
+    labels: *id015
+    components: *id016
   - name: HCP Backup CP Up
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-backup-cp-up-ip-integration-main
     gating: false
     informing: true
-    pass_count: 3
-    fail_count: 4
+    pass_count: 2
+    fail_count: 5
     total: 7
-    pass_rate: 43
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-backup-cp-up-ip-integration-main/2129123970404847616
-    last_failure_date: '2026-12-05'
+    pass_rate: 29
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-backup-cp-up-ip-integration-main/2129486419301765120
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 3
-    failing_tests: []
+    consecutive_failures: 4
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id014
+    labels: *id015
+    components: *id016
   - name: HCP Backup CP In Progress
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-backup-cpupzfin-integration-main
     gating: false
     informing: true
-    pass_count: 3
-    fail_count: 4
+    pass_count: 2
+    fail_count: 5
     total: 7
-    pass_rate: 43
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-backup-cpupzfin-integration-main/2129123974280384512
-    last_failure_date: '2026-12-05'
+    pass_rate: 29
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-backup-cpupzfin-integration-main/2129486423496069120
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 3
-    failing_tests: []
+    consecutive_failures: 4
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id014
+    labels: *id015
+    components: *id016
   - name: HCP Backup MC One
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-backup-mc-one-integration-main
     gating: false
     informing: true
-    pass_count: 4
-    fail_count: 3
+    pass_count: 3
+    fail_count: 4
     total: 7
-    pass_rate: 57
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-backup-mc-one-integration-main/2129123976281067520
-    last_failure_date: '2026-12-05'
+    pass_rate: 43
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-backup-mc-one-integration-main/2129486426016845824
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 3
-    failing_tests: []
+    consecutive_failures: 4
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id014
+    labels: *id015
+    components: *id016
   - name: HCP AD Regional
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-ad-integration-regional-main
     gating: false
@@ -2487,24 +1921,17 @@ categories:
     fail_count: 7
     total: 7
     pass_rate: 0
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-ad-integration-regional-main/2129123967049404416
-    last_failure_date: '2026-12-05'
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-ad-integration-regional-main/2129486415107461120
+    last_failure_date: '2026-12-06'
     failure_classification: ''
     consecutive_failures: 20
-    failing_tests: []
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id014
+    labels: *id015
+    components: *id016
 - id: ocm-fvt-hcp-prd
   name: OCM FVT HCP PROD
   pass_rate: 0
@@ -2521,16 +1948,15 @@ categories:
     pass_rate: 0
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-production-ocm-fvt-periodic-cs-rosa-hcp-ad-production-main/2127236407662481408
     last_failure_date: '2026-11-30'
-    failure_classification: Env/config issue
+    failure_classification: Product bug
     consecutive_failures: 1
     failing_tests:
-    - Reject unsupported workload-type values on node pool create
-    - Reject unsupported workload-type on PATCH
-    failure_summary: Production run lacked rejection behavior for the two negative
-      workload-type checks.
-    diagnosis: 'Prow tests observed nil error for unsupported workload-type on create
-      and PATCH. Public PR #490 subsequently excludes these negative checks from production
-      runs until server-side validation is enforced there: https://github.com/openshift-online/rosa-backend-tests/pull/490'
+    - 'Day2CH: reject unsupported workload-type values on node-pool create'
+    - 'Day2CH: reject unsupported workload-type on PATCH'
+    failure_summary: Day2CH negative validation accepted an unsupported workload-type
+      value.
+    diagnosis: The CI analysis reports the test expected `workload-type=container`
+      to be rejected but received no error; this is a test/API contract mismatch.
     team:
       id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
       name: ROSA Cluster Service Focaccia
@@ -2544,7 +1970,7 @@ categories:
     - clusters-service
 - id: ocm-fvt-classic-stg
   name: OCM FVT Classic STG
-  pass_rate: 66
+  pass_rate: 61
   trend: stable
   health: yellow
   jobs:
@@ -2552,27 +1978,28 @@ categories:
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-ad-staging-main
     gating: true
     informing: false
-    pass_count: 3
-    fail_count: 4
+    pass_count: 2
+    fail_count: 5
     total: 7
-    pass_rate: 43
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-ad-staging-main/2129043142639357952
-    last_failure_date: '2026-12-05'
+    pass_rate: 29
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-ad-staging-main/2129405543364694016
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 2
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
+    team: &id017
       id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
       name: ROSA Cluster Service Focaccia
       slack_channel: rosa-coffee-focaccia
       slack_alias: team-rosa-coffee
-    labels:
+    labels: &id018
     - ci-failure
     - ocm-fvt
     - clusters-service
-    components:
+    components: &id019
     - clusters-service
   - name: STS AD
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-sts-ad-staging-main
@@ -2582,76 +2009,55 @@ categories:
     fail_count: 6
     total: 7
     pass_rate: 14
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-sts-ad-staging-main/2129048359590170624
-    last_failure_date: '2026-12-05'
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-sts-ad-staging-main/2129410792607453184
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 2
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id017
+    labels: *id018
+    components: *id019
   - name: STS PL
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-sts-pl-staging-main
     gating: true
     informing: false
-    pass_count: 6
-    fail_count: 1
+    pass_count: 5
+    fail_count: 2
     total: 7
-    pass_rate: 86
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-sts-pl-staging-main/2129053204409749504
-    last_failure_date: '2026-12-05'
+    pass_rate: 71
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-sts-pl-staging-main/2129415609782374400
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 2
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id017
+    labels: *id018
+    components: *id019
   - name: STS Shared VPC
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-sts-shared-vpc-staging-main
     gating: true
     informing: false
-    pass_count: 3
-    fail_count: 4
+    pass_count: 2
+    fail_count: 5
     total: 7
-    pass_rate: 43
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-sts-shared-vpc-staging-main/2129058237574549504
-    last_failure_date: '2026-12-05'
+    pass_rate: 29
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-sts-shared-vpc-staging-main/2129420643031060480
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 2
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id017
+    labels: *id018
+    components: *id019
   - name: STS Custom Channel
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-classic-cust-chan-staging-main
     gating: true
@@ -2667,17 +2073,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id017
+    labels: *id018
+    components: *id019
   - name: STS Upgrade
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-sts-upgrade-staging-main
     gating: true
@@ -2693,17 +2091,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id017
+    labels: *id018
+    components: *id019
   - name: STS n-X Y-Upgrade
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-sts-nx-y-upgrade-staging-main
     gating: true
@@ -2719,17 +2109,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id017
+    labels: *id018
+    components: *id019
   - name: OCM Resources
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-ocm-resources-staging-main
     gating: true
@@ -2745,17 +2127,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id017
+    labels: *id018
+    components: *id019
   - name: OSD RH AWS
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-osd-rh-aws-staging-main
     gating: true
@@ -2764,24 +2138,17 @@ categories:
     fail_count: 4
     total: 7
     pass_rate: 43
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-osd-rh-aws-staging-main/2129063715918581760
-    last_failure_date: '2026-12-05'
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-osd-rh-aws-staging-main/2129426075611041792
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 2
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id017
+    labels: *id018
+    components: *id019
   - name: OSD RH AWS OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-osd-rh-aws-ocp5-latest-rc-staging-main
     gating: false
@@ -2797,17 +2164,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id017
+    labels: *id018
+    components: *id019
   - name: ROSA AD OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-ad-ocp5-latest-rc-staging-main
     gating: false
@@ -2823,17 +2182,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id017
+    labels: *id018
+    components: *id019
   - name: STS AD OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-sts-ad-ocp5-latest-rc-staging-main
     gating: true
@@ -2849,17 +2200,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id017
+    labels: *id018
+    components: *id019
   - name: STS n-X Y-Upgrade OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-sts-nx-y-upg-ocp5-lt-rc-staging-main
     gating: false
@@ -2875,17 +2218,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id017
+    labels: *id018
+    components: *id019
   - name: STS PL OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-sts-pl-ocp5-latest-rc-staging-main
     gating: false
@@ -2901,17 +2236,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id017
+    labels: *id018
+    components: *id019
   - name: STS Shared VPC OCP5
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-staging-ocm-fvt-periodic-cs-rosa-sts-shvpc-ocp5-lt-rc-staging-main
     gating: false
@@ -2927,17 +2254,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id017
+    labels: *id018
+    components: *id019
 - id: ocm-fvt-classic-int
   name: OCM FVT Classic INT
   pass_rate: null
@@ -2948,27 +2267,27 @@ categories:
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-integration-ocm-fvt-periodic-cs-rosa-sts-ad-integration-main
     gating: false
     informing: true
-    pass_count: 4
-    fail_count: 3
+    pass_count: 3
+    fail_count: 4
     total: 7
-    pass_rate: 57
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-integration-ocm-fvt-periodic-cs-rosa-sts-ad-integration-main/2129123962855100416
-    last_failure_date: '2026-12-05'
+    pass_rate: 43
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-integration-ocm-fvt-periodic-cs-rosa-sts-ad-integration-main/2129486410082684928
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
+    consecutive_failures: 2
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
+    team: &id020
       id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
       name: ROSA Cluster Service Focaccia
       slack_channel: rosa-coffee-focaccia
       slack_alias: team-rosa-coffee
-    labels:
+    labels: &id021
     - ci-failure
     - ocm-fvt
     - clusters-service
-    components:
+    components: &id022
     - clusters-service
   - name: STS Custom Channel
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-integration-ocm-fvt-periodic-cs-rosa-classic-cust-chan-integration-main
@@ -2985,43 +2304,27 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id020
+    labels: *id021
+    components: *id022
   - name: OSD CCS AWS AD
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-aws-integration-ocm-fvt-periodic-cs-osd-ccs-aws-ad-integration-main
     gating: false
     informing: true
-    pass_count: 4
-    fail_count: 3
+    pass_count: 3
+    fail_count: 4
     total: 7
-    pass_rate: 57
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-aws-integration-ocm-fvt-periodic-cs-osd-ccs-aws-ad-integration-main/2129123950267994112
-    last_failure_date: '2026-12-05'
+    pass_rate: 43
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-aws-integration-ocm-fvt-periodic-cs-osd-ccs-aws-ad-integration-main/2129486402528743424
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
+    consecutive_failures: 2
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id020
+    labels: *id021
+    components: *id022
 - id: ocm-fvt-classic-prd
   name: OCM FVT Classic PROD
   pass_rate: 100
@@ -3056,88 +2359,75 @@ categories:
     - clusters-service
 - id: ocm-fvt-gcp-stg
   name: OCM FVT GCP STG
-  pass_rate: 73
-  trend: stable
+  pass_rate: 64
+  trend: degrading
   health: yellow
   jobs:
   - name: GCP CCS AD
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-ccs-gcp-ad-staging-main
     gating: true
     informing: false
-    pass_count: 5
-    fail_count: 2
+    pass_count: 4
+    fail_count: 3
     total: 7
-    pass_rate: 71
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-ccs-gcp-ad-staging-main/2129138915720826880
-    last_failure_date: '2026-12-05'
+    pass_rate: 57
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-ccs-gcp-ad-staging-main/2129501309273903104
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 2
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
+    team: &id023
       id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
       name: ROSA Cluster Service Focaccia
       slack_channel: rosa-coffee-focaccia
       slack_alias: team-rosa-coffee
-    labels:
+    labels: &id024
     - ci-failure
     - ocm-fvt
     - clusters-service
-    components:
+    components: &id025
     - clusters-service
   - name: GCP Marketplace
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-ccs-gcp-marketplace-staging-main
+    gating: true
+    informing: false
+    pass_count: 2
+    fail_count: 5
+    total: 7
+    pass_rate: 29
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-ccs-gcp-marketplace-staging-main/2129486405041131520
+    last_failure_date: '2026-12-06'
+    failure_classification: ''
+    consecutive_failures: 2
+    failing_tests:
+    - rosa-e2e-ocm-fvt
+    failure_summary: ''
+    diagnosis: ''
+    team: *id023
+    labels: *id024
+    components: *id025
+  - name: GCP Non-Cross-Proj WIF
+    prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-gcp-non-cross-proj-wif-staging-main
     gating: true
     informing: false
     pass_count: 3
     fail_count: 4
     total: 7
     pass_rate: 43
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-ccs-gcp-marketplace-staging-main/2129123952780382208
-    last_failure_date: '2026-12-05'
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-gcp-non-cross-proj-wif-staging-main/2129501311790485504
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 3
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
-  - name: GCP Non-Cross-Proj WIF
-    prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-gcp-non-cross-proj-wif-staging-main
-    gating: true
-    informing: false
-    pass_count: 4
-    fail_count: 3
-    total: 7
-    pass_rate: 57
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-gcp-non-cross-proj-wif-staging-main/2129138918245797888
-    last_failure_date: '2026-12-05'
-    failure_classification: ''
-    consecutive_failures: 2
-    failing_tests: []
-    failure_summary: ''
-    diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id023
+    labels: *id024
+    components: *id025
   - name: GCP Root Disk
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-gcp-root-disk-staging-main
     gating: true
@@ -3153,69 +2443,47 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id023
+    labels: *id024
+    components: *id025
   - name: GCP WIF SV
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-gcp-wif-sv-staging-main
     gating: true
     informing: false
-    pass_count: 5
-    fail_count: 2
+    pass_count: 4
+    fail_count: 3
     total: 7
-    pass_rate: 71
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-gcp-wif-sv-staging-main/2129138923278962688
-    last_failure_date: '2026-12-05'
+    pass_rate: 57
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-gcp-wif-sv-staging-main/2129501315150123008
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 2
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id023
+    labels: *id024
+    components: *id025
   - name: GCP PSC WIF SV
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-gcp-psc-wif-sv-staging-main
     gating: false
     informing: false
-    pass_count: 3
-    fail_count: 4
+    pass_count: 2
+    fail_count: 5
     total: 7
-    pass_rate: 43
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-gcp-psc-wif-sv-staging-main/2129154017144606720
-    last_failure_date: '2026-12-05'
+    pass_rate: 29
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-gcp-psc-wif-sv-staging-main/2129516413109407744
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 2
+    failing_tests:
+    - rosa-e2e-ocm-fvt
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id023
+    labels: *id024
+    components: *id025
   - name: GCP WIF Version Pruning
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-gcp-wif-version-pruning-staging-main
     gating: false
@@ -3231,17 +2499,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id023
+    labels: *id024
+    components: *id025
   - name: GCP Firewall Rules
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-gcp-firewall-rules-staging-main
     gating: false
@@ -3257,17 +2517,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 461df7eb-f4e2-4492-84f4-b24ad53f3201
-      name: ROSA Cluster Service Focaccia
-      slack_channel: rosa-coffee-focaccia
-      slack_alias: team-rosa-coffee
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - clusters-service
-    components:
-    - clusters-service
+    team: *id023
+    labels: *id024
+    components: *id025
 - id: ocm-fvt-gcp-prd
   name: OCM FVT GCP PROD
   pass_rate: 100
@@ -3321,16 +2573,16 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
+    team: &id026
       id: bd8a0aae-863d-4ea3-a697-028b5043fc08
       name: ROSA Fleet Manager
       slack_channel: team-rosa-fleet-manager
       slack_alias: team-rosa-fleet-manager
-    labels:
+    labels: &id027
     - ci-failure
     - ocm-fvt
     - osd-fleet-manager
-    components:
+    components: &id028
     - osd-fleet-manager
   - name: OSDFM MC Autoscaling
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osdfm-integration-ocm-fvt-periodic-osdfm-mc-autoscaling-integration
@@ -3344,20 +2596,13 @@ categories:
     last_failure_date: '2026-12-03'
     failure_classification: ''
     consecutive_failures: 1
-    failing_tests: []
+    failing_tests:
+    - rosa-e2e-ocm-fvt-longrunning
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: bd8a0aae-863d-4ea3-a697-028b5043fc08
-      name: ROSA Fleet Manager
-      slack_channel: team-rosa-fleet-manager
-      slack_alias: team-rosa-fleet-manager
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - osd-fleet-manager
-    components:
-    - osd-fleet-manager
+    team: *id026
+    labels: *id027
+    components: *id028
   - name: OSDFM SC Autoscaling
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osdfm-integration-ocm-fvt-periodic-osdfm-sc-autoscaling-integration
     gating: false
@@ -3370,20 +2615,13 @@ categories:
     last_failure_date: '2026-12-02'
     failure_classification: ''
     consecutive_failures: 1
-    failing_tests: []
+    failing_tests:
+    - rosa-e2e-ocm-fvt-longrunning
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: bd8a0aae-863d-4ea3-a697-028b5043fc08
-      name: ROSA Fleet Manager
-      slack_channel: team-rosa-fleet-manager
-      slack_alias: team-rosa-fleet-manager
-    labels:
-    - ci-failure
-    - ocm-fvt
-    - osd-fleet-manager
-    components:
-    - osd-fleet-manager
+    team: *id026
+    labels: *id027
+    components: *id028
 - id: ocm-fvt-osdfm-stg
   name: OCM FVT OSDFM STG
   pass_rate: 100
@@ -3426,26 +2664,26 @@ categories:
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-hypershift-ci-rosa-hcp-e2e-integration-stable-4-22
     gating: false
     informing: true
-    pass_count: 6
-    fail_count: 1
+    pass_count: 5
+    fail_count: 2
     total: 7
-    pass_rate: 86
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-hypershift-ci-rosa-hcp-e2e-integration-stable-4-22/2129078522822529024
-    last_failure_date: '2026-12-05'
+    pass_rate: 71
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-hypershift-ci-rosa-hcp-e2e-integration-stable-4-22/2129440945689595904
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
+    consecutive_failures: 2
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
+    team: &id029
       id: a5267ed5-eaa8-4cd6-90e3-d0ce145dbfbf
       name: ROSA HCP Platform
       slack_channel: team-rosa-hcp-platform
       slack_alias: team-rosa-hcp-platform
-    labels:
+    labels: &id030
     - ci-failure
     - hypershift-ci
-    components:
+    components: &id031
     - hypershift
   - name: STG HCP 4.22
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-hypershift-ci-rosa-hcp-e2e-staging-stable-4-22
@@ -3458,23 +2696,17 @@ categories:
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-hypershift-ci-rosa-hcp-e2e-staging-stable-4-22/2129093626796445696
     last_failure_date: '2026-12-05'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 0
+    failing_tests:
+    - rosa-hypershift-operator-deploy
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a5267ed5-eaa8-4cd6-90e3-d0ce145dbfbf
-      name: ROSA HCP Platform
-      slack_channel: team-rosa-hcp-platform
-      slack_alias: team-rosa-hcp-platform
-    labels:
-    - ci-failure
-    - hypershift-ci
-    components:
-    - hypershift
+    team: *id029
+    labels: *id030
+    components: *id031
 - id: hcp-conformance
   name: HCP Conformance
-  pass_rate: 24
+  pass_rate: 20
   trend: degrading
   health: red
   jobs:
@@ -3482,23 +2714,25 @@ categories:
     prow_job: periodic-ci-openshift-release-main-nightly-4.19-e2e-rosa-hcp-ovn
     gating: false
     informing: false
-    pass_count: 5
-    fail_count: 2
+    pass_count: 4
+    fail_count: 3
     total: 7
-    pass_rate: 71
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-4.19-e2e-rosa-hcp-ovn/2129020488129712128
-    last_failure_date: '2026-12-05'
+    pass_rate: 57
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-4.19-e2e-rosa-hcp-ovn/2129382893498142720
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 2
-    failing_tests: []
+    consecutive_failures: 3
+    failing_tests:
+    - rosa-cluster-provision
+    - gather-extra
     failure_summary: ''
     diagnosis: ''
-    team:
+    team: &id032
       id: 97412673-7d28-430b-bdee-ce3d1eb702b2
       name: ROSA CI
       slack_channel: wg-rosa-cicd
       slack_alias: rosa-release-assurance-team
-    labels:
+    labels: &id033
     - ci-failure
     - conformance
     components: []
@@ -3510,23 +2744,16 @@ categories:
     fail_count: 5
     total: 7
     pass_rate: 29
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-4.20-e2e-rosa-hcp-ovn/2129030562260717568
-    last_failure_date: '2026-12-05'
-    failure_classification: Env/config issue
-    consecutive_failures: 1
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-4.20-e2e-rosa-hcp-ovn/2129392960012292096
+    last_failure_date: '2026-12-06'
+    failure_classification: Product bug
+    consecutive_failures: 2
     failing_tests:
     - rosa-cluster-provision
-    failure_summary: Cluster provisioning failed during region validation.
-    diagnosis: The provisioning step returned CLUSTERS-MGMT-400 for invalid region
-      me-west-1; this is an environment/configuration failure before conformance execution.
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - conformance
+    failure_summary: Cluster provisioning failed during AWS region lookup.
+    diagnosis: 'Prow reported `CLUSTERS-MGMT-400` with `Invalid region: [me-west-1]`.'
+    team: *id032
+    labels: *id033
     components: []
   - name: HCP 4.21
     prow_job: periodic-ci-openshift-release-main-nightly-4.21-e2e-rosa-hcp-ovn
@@ -3536,47 +2763,40 @@ categories:
     fail_count: 7
     total: 7
     pass_rate: 0
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-4.21-e2e-rosa-hcp-ovn/2129040653156356096
-    last_failure_date: '2026-12-05'
-    failure_classification: Env/config issue
-    consecutive_failures: 15
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-4.21-e2e-rosa-hcp-ovn/2129403064145154048
+    last_failure_date: '2026-12-06'
+    failure_classification: Product bug
+    consecutive_failures: 16
     failing_tests:
     - rosa-cluster-provision
-    failure_summary: Cluster provisioning failed during region validation.
-    diagnosis: The provisioning step returned CLUSTERS-MGMT-400 for invalid region
-      me-west-1; this is an environment/configuration failure before conformance execution.
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - conformance
+    failure_summary: Cluster provisioning failed during AWS region lookup.
+    diagnosis: 'Prow reported `CLUSTERS-MGMT-400` with `Invalid region: [me-west-1]`
+      while the cluster create request used another region. The run was on build03
+      during a separate degraded build-farm outage; the outage record describes resource
+      scheduling/DNS on unrelated jobs and does not establish the cause of this management-service
+      response.'
+    team: *id032
+    labels: *id033
     components: []
   - name: HCP 4.22
     prow_job: periodic-ci-openshift-release-main-nightly-4.22-e2e-rosa-hcp-ovn
     gating: false
     informing: false
-    pass_count: 4
-    fail_count: 3
+    pass_count: 3
+    fail_count: 4
     total: 7
-    pass_rate: 57
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-4.22-e2e-rosa-hcp-ovn/2129010478741983232
-    last_failure_date: '2026-12-05'
+    pass_rate: 43
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-4.22-e2e-rosa-hcp-ovn/2129373813639483392
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 1
-    failing_tests: []
+    consecutive_failures: 2
+    failing_tests:
+    - rosa-cluster-provision
+    - conformance-tests
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - conformance
+    team: *id032
+    labels: *id033
     components: []
   - name: HCP 5.0
     prow_job: periodic-ci-openshift-release-main-nightly-5.0-e2e-rosa-hcp-ovn
@@ -3586,23 +2806,16 @@ categories:
     fail_count: 6
     total: 7
     pass_rate: 14
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-5.0-e2e-rosa-hcp-ovn/2129053965877252096
-    last_failure_date: '2026-12-05'
-    failure_classification: Env/config issue
-    consecutive_failures: 1
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-5.0-e2e-rosa-hcp-ovn/2129416364673208320
+    last_failure_date: '2026-12-06'
+    failure_classification: Product bug
+    consecutive_failures: 2
     failing_tests:
     - rosa-cluster-provision
-    failure_summary: Cluster provisioning failed during region validation.
-    diagnosis: The provisioning step returned CLUSTERS-MGMT-400 for invalid region
-      me-west-1; this is an environment/configuration failure before conformance execution.
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - conformance
+    failure_summary: Cluster provisioning failed during AWS region lookup.
+    diagnosis: 'Prow reported `CLUSTERS-MGMT-400` with `Invalid region: [me-west-1]`.'
+    team: *id032
+    labels: *id033
     components: []
   - name: HCP 5.1
     prow_job: periodic-ci-openshift-release-main-nightly-5.1-e2e-rosa-hcp-ovn
@@ -3612,23 +2825,18 @@ categories:
     fail_count: 7
     total: 7
     pass_rate: 0
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-5.1-e2e-rosa-hcp-ovn/2129004980818939904
-    last_failure_date: '2026-12-05'
-    failure_classification: Env/config issue
-    consecutive_failures: 8
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-5.1-e2e-rosa-hcp-ovn/2129367290808897536
+    last_failure_date: '2026-12-06'
+    failure_classification: Product bug
+    consecutive_failures: 9
     failing_tests:
     - rosa-cluster-provision
-    failure_summary: Cluster provisioning failed during region validation.
-    diagnosis: The provisioning step returned CLUSTERS-MGMT-400 for invalid region
-      me-west-1; this is an environment/configuration failure before conformance execution.
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - conformance
+    failure_summary: Cluster provisioning failed during AWS region lookup.
+    diagnosis: 'Prow reported `CLUSTERS-MGMT-400` with `Invalid region: [me-west-1]`.
+      The run was on build03 during a separate degraded build-farm outage; no evidence
+      ties that capacity/DNS incident to the region-list response.'
+    team: *id032
+    labels: *id033
     components: []
   - name: HCP 5.2
     prow_job: periodic-ci-openshift-release-main-nightly-5.2-e2e-rosa-hcp-ovn
@@ -3638,29 +2846,21 @@ categories:
     fail_count: 7
     total: 7
     pass_rate: 0
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-5.2-e2e-rosa-hcp-ovn/2128988024086728704
-    last_failure_date: '2026-12-04'
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-5.2-e2e-rosa-hcp-ovn/2129350416909996032
+    last_failure_date: '2026-12-05'
     failure_classification: Env/config issue
-    consecutive_failures: 11
+    consecutive_failures: 12
     failing_tests:
     - rosa-cluster-provision
-    failure_summary: Cluster provisioning could not resolve the requested nightly
-      version.
-    diagnosis: The provisioning lookup reported that version pattern 5.2 was not found
-      in the nightly channel; this is channel/version availability, not a conformance
-      assertion.
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - conformance
+    failure_summary: Requested 5.2 nightly version pattern was not found.
+    diagnosis: Prow reported `Version pattern 5.2 not found in nightly channel`; the
+      job could not locate a matching payload.
+    team: *id032
+    labels: *id033
     components: []
 - id: classic-conformance
   name: Classic STS Conformance
-  pass_rate: 64
+  pass_rate: 54
   trend: stable
   health: yellow
   jobs:
@@ -3668,25 +2868,26 @@ categories:
     prow_job: periodic-ci-openshift-release-main-nightly-4.19-e2e-rosa-sts-ovn
     gating: false
     informing: false
-    pass_count: 4
-    fail_count: 3
+    pass_count: 3
+    fail_count: 4
     total: 7
-    pass_rate: 57
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-4.19-e2e-rosa-sts-ovn/2129025567960338432
-    last_failure_date: '2026-12-05'
-    failure_classification: Env/config issue
-    consecutive_failures: 1
+    pass_rate: 43
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-4.19-e2e-rosa-sts-ovn/2129387973664313344
+    last_failure_date: '2026-12-06'
+    failure_classification: Product bug
+    consecutive_failures: 2
     failing_tests:
     - rosa-cluster-provision
-    failure_summary: Cluster provisioning failed during region validation.
-    diagnosis: The provisioning step returned CLUSTERS-MGMT-400 for invalid region
-      me-west-1; conformance tests did not run.
-    team:
+    failure_summary: Cluster provisioning failed during AWS region lookup.
+    diagnosis: 'Prow reported `CLUSTERS-MGMT-400` with `Invalid region: [me-west-1]`;
+      no conformance tests ran. The run was on build03 during a separate degraded
+      build-farm outage; no causal link is established.'
+    team: &id034
       id: 97412673-7d28-430b-bdee-ce3d1eb702b2
       name: ROSA CI
       slack_channel: wg-rosa-cicd
       slack_alias: rosa-release-assurance-team
-    labels:
+    labels: &id035
     - ci-failure
     - conformance
     components: []
@@ -3694,53 +2895,43 @@ categories:
     prow_job: periodic-ci-openshift-release-main-nightly-4.20-e2e-rosa-sts-ovn
     gating: false
     informing: false
-    pass_count: 6
-    fail_count: 1
+    pass_count: 5
+    fail_count: 2
     total: 7
-    pass_rate: 86
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-4.20-e2e-rosa-sts-ovn/2129035602966876160
-    last_failure_date: '2026-12-05'
-    failure_classification: Env/config issue
-    consecutive_failures: 1
+    pass_rate: 71
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-4.20-e2e-rosa-sts-ovn/2129398009903976448
+    last_failure_date: '2026-12-06'
+    failure_classification: Product bug
+    consecutive_failures: 2
     failing_tests:
     - rosa-cluster-provision
-    failure_summary: Cluster provisioning failed during region validation.
-    diagnosis: The provisioning step returned CLUSTERS-MGMT-400 for invalid region
-      me-west-1; conformance tests did not run.
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - conformance
+    failure_summary: Cluster provisioning failed during AWS region lookup.
+    diagnosis: 'Prow reported `CLUSTERS-MGMT-400` with `Invalid region: [me-west-1]`;
+      no conformance tests ran. The run was on build03 during a separate degraded
+      build-farm outage; no causal link is established.'
+    team: *id034
+    labels: *id035
     components: []
   - name: STS 4.21
     prow_job: periodic-ci-openshift-release-main-nightly-4.21-e2e-rosa-sts-ovn
     gating: false
     informing: false
-    pass_count: 4
-    fail_count: 3
+    pass_count: 3
+    fail_count: 4
     total: 7
-    pass_rate: 57
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-4.21-e2e-rosa-sts-ovn/2129005389822300160
-    last_failure_date: '2026-12-05'
-    failure_classification: Env/config issue
-    consecutive_failures: 2
+    pass_rate: 43
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-4.21-e2e-rosa-sts-ovn/2129367794322509824
+    last_failure_date: '2026-12-06'
+    failure_classification: Product bug
+    consecutive_failures: 3
     failing_tests:
     - rosa-cluster-provision
-    failure_summary: Cluster provisioning failed during region validation.
-    diagnosis: The provisioning step returned CLUSTERS-MGMT-400 for invalid region
-      me-west-1; conformance tests did not run.
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - conformance
+    failure_summary: Cluster provisioning failed during AWS region lookup.
+    diagnosis: 'Prow reported `CLUSTERS-MGMT-400` with `Invalid region: [me-west-1]`;
+      no conformance tests ran. The run was on build03 during a separate degraded
+      build-farm outage; no causal link is established.'
+    team: *id034
+    labels: *id035
     components: []
   - name: STS 4.22
     prow_job: periodic-ci-openshift-release-main-nightly-4.22-e2e-rosa-sts-ovn
@@ -3750,27 +2941,22 @@ categories:
     fail_count: 3
     total: 7
     pass_rate: 57
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-4.22-e2e-rosa-sts-ovn/2129015455048798208
-    last_failure_date: '2026-12-05'
-    failure_classification: Env/config issue
-    consecutive_failures: 1
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-release-main-nightly-4.22-e2e-rosa-sts-ovn/2129377860408840192
+    last_failure_date: '2026-12-06'
+    failure_classification: Product bug
+    consecutive_failures: 2
     failing_tests:
     - rosa-cluster-provision
-    failure_summary: Cluster provisioning failed during region validation.
-    diagnosis: The provisioning step returned CLUSTERS-MGMT-400 for invalid region
-      me-west-1; conformance tests did not run.
-    team:
-      id: 97412673-7d28-430b-bdee-ce3d1eb702b2
-      name: ROSA CI
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
-    labels:
-    - ci-failure
-    - conformance
+    failure_summary: Cluster provisioning failed during AWS region lookup.
+    diagnosis: 'Prow reported `CLUSTERS-MGMT-400` with `Invalid region: [me-west-1]`;
+      no conformance tests ran. The run was on build03 during a separate degraded
+      build-farm outage; no causal link is established.'
+    team: *id034
+    labels: *id035
     components: []
 - id: rosa-cli-jobs
   name: ROSA CLI E2E
-  pass_rate: 59
+  pass_rate: 58
   trend: stable
   health: yellow
   jobs:
@@ -3782,25 +2968,25 @@ categories:
     fail_count: 1
     total: 1
     pass_rate: 0
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-rosa-master-e2e-rosa-day1-negative-f7/2127014969189863424
-    last_failure_date: '2026-11-29'
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-rosa-master-e2e-rosa-day1-negative-f7/2129551758274334720
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 10
+    consecutive_failures: 11
     failing_tests:
-    - test_rosacli_cluster.go:2651 assertion (test name unavailable)
-    failure_summary: Assertion mismatch reported; build and test artifacts were redacted.
-    diagnosis: Only the assertion location and a partial account-role/billing-output
-      expectation were available; redaction prevents verifying whether the test expectation
-      or product response is wrong. Classification remains unresolved.
-    team:
+    - rosa-tests
+    failure_summary: Prow redacted the build log; the exact failing test is unconfirmed.
+    diagnosis: The Prow build-log artifact was a redacted placeholder; JUnit only
+      confirmed the test phase failed. No specific failure bucket is supported by
+      available evidence.
+    team: &id036
       id: a23288d3-e663-4c68-8580-ce719fc78cfc
       name: ROSA CLI/Terraform
       slack_channel: ocm-qe-prow-ci-jobs
       slack_alias: rosa-cli-tf-team
-    labels:
+    labels: &id037
     - ci-failure
     - rosa-cli
-    components:
+    components: &id038
     - rosa-cli
   - name: Day-1 Supplemental
     prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-day1-supplemental-f3
@@ -3817,16 +3003,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
+    team: *id036
+    labels: *id037
+    components: *id038
   - name: HCP ARM
     prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-hcp-arm-f7
     gating: false
@@ -3839,47 +3018,36 @@ categories:
     last_failure_date: '2026-11-30'
     failure_classification: ''
     consecutive_failures: 3
-    failing_tests: []
-    failure_summary: ''
-    diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
+    failing_tests:
+    - rosa-tests-runtime-check-failures
+    failure_summary: Runtime check reported a Day2 test failure; the exact test is
+      unavailable.
+    diagnosis: The CI analysis could not retrieve the oversized JUnit artifact needed
+      to name the failure or establish its cause.
+    team: *id036
+    labels: *id037
+    components: *id038
   - name: HCP Advanced
     prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-hcp-advanced-f3
     gating: false
     informing: false
     pass_count: 0
-    fail_count: 3
-    total: 3
+    fail_count: 2
+    total: 2
     pass_rate: 0
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-rosa-master-e2e-rosa-hcp-advanced-f3/2128904472703799296
     last_failure_date: '2026-12-04'
-    failure_classification: Resilience / de-flake
+    failure_classification: ''
     consecutive_failures: 9
     failing_tests:
-    - Network verifier [id:70370]
-    failure_summary: Network-verifier status did not synchronize within the test timeout.
-    diagnosis: After the test broke reachability, the expected subnet invalid-configuration
-      details were not synchronized within 600 seconds. Evidence supports a wait/timeout
-      failure, but does not establish whether service behavior is slow or incorrect.
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
+    - rosa-tests-runtime-check-failures
+    failure_summary: Runtime check reported a destructive-phase failure; the exact
+      test is unavailable.
+    diagnosis: The CI analysis could not retrieve the oversized JUnit artifact needed
+      to name the failure or establish its cause.
+    team: *id036
+    labels: *id037
+    components: *id038
   - name: HCP Advanced Regional
     prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-hcp-advanced-regional-f3
     gating: false
@@ -3895,75 +3063,52 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
+    team: *id036
+    labels: *id037
+    components: *id038
   - name: HCP External Auth
     prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-hcp-external-auth-f3
-    gating: false
-    informing: false
-    pass_count: 0
-    fail_count: 3
-    total: 3
-    pass_rate: 0
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-rosa-master-e2e-rosa-hcp-external-auth-f3/2128874799743635456
-    last_failure_date: '2026-12-04'
-    failure_classification: Resilience / de-flake
-    consecutive_failures: 13
-    failing_tests:
-    - 'HCP day-2 AWS tags: update cluster tags without rollout'
-    - 'HCP day-2 AWS tags: update pool tags and remove OCM overrides'
-    failure_summary: Two tag-update checks timed out waiting for the tag-test node
-      pool to reach one replica.
-    diagnosis: Both failures were context-deadline timeouts after roughly 30 minutes.
-      Available evidence does not distinguish slow scaling from a product-side scaling
-      issue; classify as resilience/de-flake pending follow-up evidence.
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
-  - name: HCP Private Link
-    prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-hcp-private-link-f3
     gating: false
     informing: false
     pass_count: 0
     fail_count: 2
     total: 2
     pass_rate: 0
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-rosa-master-e2e-rosa-hcp-private-link-f3/2128209520327921664
-    last_failure_date: '2026-12-02'
-    failure_classification: Test bug
-    consecutive_failures: 11
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-rosa-master-e2e-rosa-hcp-external-auth-f3/2128874799743635456
+    last_failure_date: '2026-12-04'
+    failure_classification: Resilience / de-flake
+    consecutive_failures: 13
     failing_tests:
-    - Edit nodepool [id:67414] can list/describe/delete nodepool upgrade policies
-    failure_summary: Node-pool upgrade-policy test panicked during version selection.
-    diagnosis: 'The failing run used ROSA source commit af05a5bad6246c9f7a7f5b6af04241d3a9ca09c9.
-      Current master includes the nil-safe version-selection change from merged PR
-      #3742; the run began before that fix landed, so no duplicate fix was opened:
-      https://github.com/openshift/rosa/pull/3742'
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
+    - 'HCP day-2 AWS tags: add/update cluster tags'
+    - 'HCP day-2 AWS tags: update pool tags'
+    failure_summary: Day2 AWS tag tests timed out waiting for node-pool replica scaling.
+    diagnosis: The CI analysis reports repeated `context deadline exceeded` while
+      waiting for the fixed-size node pool to reach one replica, after the tests’
+      ~30-minute deadline. The job ran on build09; available evidence does not establish
+      a build-farm outage cause.
+    team: *id036
+    labels: *id037
+    components: *id038
+  - name: HCP Private Link
+    prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-hcp-private-link-f3
+    gating: false
+    informing: false
+    pass_count: 0
+    fail_count: 3
+    total: 3
+    pass_rate: 0
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-rosa-master-e2e-rosa-hcp-private-link-f3/2129296560532492288
+    last_failure_date: '2026-12-05'
+    failure_classification: Product bug
+    consecutive_failures: 12
+    failing_tests:
+    - 'rosa-setup: cluster preparation by profile'
+    failure_summary: Cluster preparation failed during AWS region lookup.
+    diagnosis: 'JUnit and Prow logs report `CLUSTERS-MGMT-400` / `Invalid region:
+      [me-west-1]` during cluster setup.'
+    team: *id036
+    labels: *id037
+    components: *id038
   - name: HCP Shared VPC
     prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-hcp-shared-vpc-f3
     gating: false
@@ -3976,19 +3121,13 @@ categories:
     last_failure_date: '2026-12-01'
     failure_classification: ''
     consecutive_failures: 0
-    failing_tests: []
+    failing_tests:
+    - rosa-tests-runtime-check-failures
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
+    team: *id036
+    labels: *id037
+    components: *id038
   - name: HCP Upgrade Y-Stream
     prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-hcp-upgrade-y-stream-f3
     gating: false
@@ -4004,23 +3143,16 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
+    team: *id036
+    labels: *id037
+    components: *id038
   - name: HCP Upgrade Z-Stream
     prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-hcp-upgrade-z-stream-f3
     gating: false
     informing: false
-    pass_count: 2
+    pass_count: 3
     fail_count: 0
-    total: 2
+    total: 3
     pass_rate: 100
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-rosa-master-e2e-rosa-hcp-upgrade-z-stream-f3/2119775409804414976
     last_failure_date: '2026-11-09'
@@ -4029,41 +3161,28 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
+    team: *id036
+    labels: *id037
+    components: *id038
   - name: Non-STS Advanced (Critical/High)
     prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-non-sts-advanced-critical-high-f3
     gating: false
     informing: false
     pass_count: 1
-    fail_count: 2
-    total: 3
-    pass_rate: 33
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-rosa-master-e2e-rosa-non-sts-advanced-critical-high-f3/2128370331658752000
-    last_failure_date: '2026-12-03'
+    fail_count: 3
+    total: 4
+    pass_rate: 25
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-rosa-master-e2e-rosa-non-sts-advanced-critical-high-f3/2129457385406730240
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 0
-    failing_tests: []
+    consecutive_failures: 1
+    failing_tests:
+    - rosa-tests-runtime-check-failures
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
+    team: *id036
+    labels: *id037
+    components: *id038
   - name: Non-STS Upgrade Y-Stream
     prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-non-sts-upgrade-y-stream-f7
     gating: false
@@ -4079,41 +3198,28 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
+    team: *id036
+    labels: *id037
+    components: *id038
   - name: OCM Resources
     prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-ocm-resources-f3
     gating: false
     informing: false
     pass_count: 2
-    fail_count: 0
-    total: 2
-    pass_rate: 100
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-rosa-master-e2e-rosa-ocm-resources-f3/2120598601204764672
-    last_failure_date: '2026-11-11'
+    fail_count: 1
+    total: 3
+    pass_rate: 67
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-rosa-master-e2e-rosa-ocm-resources-f3/2129295820531437568
+    last_failure_date: '2026-12-05'
     failure_classification: ''
-    consecutive_failures: 0
-    failing_tests: []
+    consecutive_failures: 1
+    failing_tests:
+    - rosa-tests
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
+    team: *id036
+    labels: *id037
+    components: *id038
   - name: STS Advanced
     prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-sts-advanced-f3
     gating: false
@@ -4129,16 +3235,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
+    team: *id036
+    labels: *id037
+    components: *id038
   - name: STS Hibernation
     prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-sts-hibernation-f14
     gating: false
@@ -4154,16 +3253,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
+    team: *id036
+    labels: *id037
+    components: *id038
   - name: STS Private Link
     prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-sts-private-link-f3
     gating: false
@@ -4179,16 +3271,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
+    team: *id036
+    labels: *id037
+    components: *id038
   - name: STS Shared VPC
     prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-sts-shared-vpc-f3
     gating: false
@@ -4204,16 +3289,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
+    team: *id036
+    labels: *id037
+    components: *id038
   - name: STS Shared VPC Upgrade Y-Stream
     prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-sts-shared-vpc-upgrade-y-stream-f3
     gating: false
@@ -4229,47 +3307,29 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
+    team: *id036
+    labels: *id037
+    components: *id038
   - name: STS Upgrade Y-Stream
     prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-sts-upgrade-y-stream-f3
     gating: false
     informing: false
     pass_count: 0
-    fail_count: 2
-    total: 2
+    fail_count: 3
+    total: 3
     pass_rate: 0
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-rosa-master-e2e-rosa-sts-upgrade-y-stream-f3/2128163969737691136
-    last_failure_date: '2026-12-02'
-    failure_classification: Test bug
-    consecutive_failures: 12
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-rosa-master-e2e-rosa-sts-upgrade-y-stream-f3/2129251009749323776
+    last_failure_date: '2026-12-05'
+    failure_classification: ''
+    consecutive_failures: 13
     failing_tests:
-    - Cluster Upgrade testing [id:73731]
-    - Cluster Upgrade testing [id:75445]
-    failure_summary: STS upgrade tests fail on role-upgrade sequencing and target-policy
-      version expectations.
-    diagnosis: 'The test invokes operator-role upgrade before account roles are upgraded
-      and expects policy version 5.0 while the observed role is 4.22. Existing draft
-      PR #3762 changes upgrade policy checks to use the target version; its CI is
-      skipped while draft.'
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
+    - rosa-setup
+    - rosa-tests
+    failure_summary: ''
+    diagnosis: ''
+    team: *id036
+    labels: *id037
+    components: *id038
   - name: STS Upgrade Z-Stream
     prow_job: periodic-ci-openshift-rosa-master-e2e-rosa-sts-upgrade-z-stream-f3
     gating: false
@@ -4285,16 +3345,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - rosa-cli
-    components:
-    - rosa-cli
+    team: *id036
+    labels: *id037
+    components: *id038
 - id: sre-operator-e2e
   name: SRE Operator E2E
   pass_rate: 90
@@ -4316,14 +3369,14 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
+    team: &id039
       id: a0f44498-f22b-4cd4-a98f-f298cc375a94
       name: MCS Rocket
       slack_channel: wg-rosa-cicd
       slack_alias: rosa-release-assurance-team
     labels:
     - route-monitor-operator
-    components:
+    components: &id040
     - certman-operator
     - cloud-ingress-operator
     - rbac-permissions-operator
@@ -4351,26 +3404,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - route-monitor-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: CAMO Promotion INT
     prow_job: periodic-ci-openshift-configure-alertmanager-operator-master-rosa-sts-e2e-promotion-int
     gating: false
@@ -4386,26 +3423,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - configure-alertmanager-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: CAMO Promotion STG
     prow_job: periodic-ci-openshift-configure-alertmanager-operator-master-rosa-sts-e2e-promotion-stage
     gating: true
@@ -4421,26 +3442,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - configure-alertmanager-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: MUO Promotion INT
     prow_job: periodic-ci-openshift-managed-upgrade-operator-master-rosa-sts-e2e-promotion-int
     gating: false
@@ -4456,26 +3461,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - managed-upgrade-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: MUO Promotion STG
     prow_job: periodic-ci-openshift-managed-upgrade-operator-master-rosa-sts-e2e-promotion-stage
     gating: true
@@ -4491,26 +3480,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - managed-upgrade-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: OAO Promotion INT
     prow_job: periodic-ci-openshift-ocm-agent-operator-master-rosa-sts-e2e-promotion-int
     gating: false
@@ -4526,26 +3499,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - ocm-agent-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: OAO Promotion STG
     prow_job: periodic-ci-openshift-ocm-agent-operator-master-rosa-sts-e2e-promotion-stage
     gating: true
@@ -4561,26 +3518,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - ocm-agent-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: OME Promotion INT
     prow_job: periodic-ci-openshift-osd-metrics-exporter-main-rosa-sts-e2e-promotion-int
     gating: false
@@ -4596,26 +3537,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - osd-metrics-exporter
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: OME Promotion STG
     prow_job: periodic-ci-openshift-osd-metrics-exporter-main-rosa-sts-e2e-promotion-stage
     gating: true
@@ -4631,26 +3556,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - osd-metrics-exporter
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: SFO Promotion INT
     prow_job: periodic-ci-openshift-splunk-forwarder-operator-master-rosa-sts-e2e-promotion-int
     gating: false
@@ -4666,26 +3575,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - splunk-forwarder-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: SFO Promotion STG
     prow_job: periodic-ci-openshift-splunk-forwarder-operator-master-rosa-sts-e2e-promotion-stage
     gating: true
@@ -4701,26 +3594,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - splunk-forwarder-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: Certman Promotion INT
     prow_job: periodic-ci-openshift-certman-operator-master-hive-e2e-promotion-int
     gating: false
@@ -4736,26 +3613,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - certman-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: Certman Promotion STG
     prow_job: periodic-ci-openshift-certman-operator-master-hive-e2e-promotion-stage
     gating: true
@@ -4771,26 +3632,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - certman-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: CIO Promotion INT
     prow_job: periodic-ci-openshift-cloud-ingress-operator-master-rosa-osd-aws-e2e-promotion-int
     gating: false
@@ -4806,26 +3651,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - cloud-ingress-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: CIO Promotion STG
     prow_job: periodic-ci-openshift-cloud-ingress-operator-master-rosa-osd-aws-e2e-promotion-stage
     gating: true
@@ -4841,26 +3670,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - cloud-ingress-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: RPO Promotion INT
     prow_job: periodic-ci-openshift-rbac-permissions-operator-master-rosa-sts-e2e-promotion-int
     gating: false
@@ -4873,29 +3686,14 @@ categories:
     last_failure_date: '2026-12-02'
     failure_classification: ''
     consecutive_failures: 0
-    failing_tests: []
+    failing_tests:
+    - rosa-operator-install
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - rbac-permissions-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: RPO Promotion STG
     prow_job: periodic-ci-openshift-rbac-permissions-operator-master-rosa-sts-e2e-promotion-stage
     gating: true
@@ -4911,26 +3709,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - rbac-permissions-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: AAO Promotion INT
     prow_job: periodic-ci-openshift-aws-account-operator-master-hive-e2e-promotion-int
     gating: false
@@ -4946,26 +3728,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - aws-account-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: AAO Promotion STG
     prow_job: periodic-ci-openshift-aws-account-operator-master-hive-e2e-promotion-stage
     gating: true
@@ -4981,26 +3747,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - aws-account-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: MCVW Promotion INT
     prow_job: periodic-ci-openshift-managed-cluster-validating-webhooks-master-rosa-sts-e2e-promotion-int
     gating: false
@@ -5013,29 +3763,14 @@ categories:
     last_failure_date: '2026-12-02'
     failure_classification: ''
     consecutive_failures: 0
-    failing_tests: []
+    failing_tests:
+    - rosa-cluster-validate-rbac
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - managed-cluster-validating-webhooks
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: MCVW Promotion STG
     prow_job: periodic-ci-openshift-managed-cluster-validating-webhooks-master-rosa-sts-e2e-promotion-stage
     gating: true
@@ -5051,26 +3786,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - managed-cluster-validating-webhooks
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: RMO GCP INT
     prow_job: periodic-ci-openshift-route-monitor-operator-master-osd-gcp-e2e-promotion-int
     gating: false
@@ -5086,26 +3805,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - route-monitor-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: RMO GCP STG
     prow_job: periodic-ci-openshift-route-monitor-operator-master-osd-gcp-e2e-promotion-stage
     gating: true
@@ -5121,26 +3824,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - route-monitor-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: CAMO GCP INT
     prow_job: periodic-ci-openshift-configure-alertmanager-operator-master-osd-gcp-e2e-promotion-int
     gating: false
@@ -5156,26 +3843,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - configure-alertmanager-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: CAMO GCP STG
     prow_job: periodic-ci-openshift-configure-alertmanager-operator-master-osd-gcp-e2e-promotion-stage
     gating: true
@@ -5191,26 +3862,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - configure-alertmanager-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: MUO GCP INT
     prow_job: periodic-ci-openshift-managed-upgrade-operator-master-osd-gcp-e2e-promotion-int
     gating: false
@@ -5223,29 +3878,14 @@ categories:
     last_failure_date: '2026-11-30'
     failure_classification: ''
     consecutive_failures: 0
-    failing_tests: []
+    failing_tests:
+    - rosa-operator-install
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - managed-upgrade-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: MUO GCP STG
     prow_job: periodic-ci-openshift-managed-upgrade-operator-master-osd-gcp-e2e-promotion-stage
     gating: true
@@ -5261,26 +3901,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - managed-upgrade-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: OAO GCP INT
     prow_job: periodic-ci-openshift-ocm-agent-operator-master-osd-gcp-e2e-promotion-int
     gating: false
@@ -5296,26 +3920,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - ocm-agent-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: OAO GCP STG
     prow_job: periodic-ci-openshift-ocm-agent-operator-master-osd-gcp-e2e-promotion-stage
     gating: true
@@ -5331,26 +3939,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - ocm-agent-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: SFO GCP INT
     prow_job: periodic-ci-openshift-splunk-forwarder-operator-master-osd-gcp-e2e-promotion-int
     gating: false
@@ -5366,26 +3958,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - splunk-forwarder-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
   - name: SFO GCP STG
     prow_job: periodic-ci-openshift-splunk-forwarder-operator-master-osd-gcp-e2e-promotion-stage
     gating: true
@@ -5401,26 +3977,10 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a0f44498-f22b-4cd4-a98f-f298cc375a94
-      name: MCS Rocket
-      slack_channel: wg-rosa-cicd
-      slack_alias: rosa-release-assurance-team
+    team: *id039
     labels:
     - splunk-forwarder-operator
-    components:
-    - certman-operator
-    - cloud-ingress-operator
-    - rbac-permissions-operator
-    - route-monitor-operator
-    - configure-alertmanager-operator
-    - aws-vpce-operator
-    - managed-upgrade-operator
-    - ocm-agent-operator
-    - osd-metrics-exporter
-    - splunk-forwarder-operator
-    - aws-account-operator
-    - managed-cluster-validating-webhooks
+    components: *id040
 - id: terraform-provider-rhcs-jobs
   name: ROSA TF E2E
   pass_rate: -1
@@ -5442,15 +4002,15 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
+    team: &id041
       id: a23288d3-e663-4c68-8580-ce719fc78cfc
       name: ROSA CLI/Terraform
       slack_channel: ocm-qe-prow-ci-jobs
       slack_alias: rosa-cli-tf-team
-    labels:
+    labels: &id042
     - ci-failure
     - terraform-provider-rhcs
-    components:
+    components: &id043
     - terraform-provider-rhcs
   - name: HCP Advanced
     prow_job: periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-hcp-advanced-f3
@@ -5467,16 +4027,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - terraform-provider-rhcs
-    components:
-    - terraform-provider-rhcs
+    team: *id041
+    labels: *id042
+    components: *id043
   - name: HCP Arm
     prow_job: periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-hcp-arm-f7
     gating: false
@@ -5489,19 +4042,14 @@ categories:
     last_failure_date: '2026-12-02'
     failure_classification: ''
     consecutive_failures: 2
-    failing_tests: []
+    failing_tests:
+    - rhcs-e2e-setup
+    - rhcs-e2e-tests
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - terraform-provider-rhcs
-    components:
-    - terraform-provider-rhcs
+    team: *id041
+    labels: *id042
+    components: *id043
   - name: HCP Encryption
     prow_job: periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-hcp-encryption-f7
     gating: false
@@ -5517,16 +4065,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - terraform-provider-rhcs
-    components:
-    - terraform-provider-rhcs
+    team: *id041
+    labels: *id042
+    components: *id043
   - name: HCP Expensive
     prow_job: periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-hcp-expensive-f7
     gating: false
@@ -5541,17 +4082,10 @@ categories:
     consecutive_failures: 0
     failing_tests: []
     failure_summary: ''
-    diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - terraform-provider-rhcs
-    components:
-    - terraform-provider-rhcs
+    diagnosis: 'History unavailable for current and previous windows: http_500.'
+    team: *id041
+    labels: *id042
+    components: *id043
   - name: HCP Full Resources
     prow_job: periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-hcp-full-resource-f7
     gating: false
@@ -5567,16 +4101,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - terraform-provider-rhcs
-    components:
-    - terraform-provider-rhcs
+    team: *id041
+    labels: *id042
+    components: *id043
   - name: HCP Network
     prow_job: periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-hcp-network-f7
     gating: false
@@ -5592,16 +4119,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - terraform-provider-rhcs
-    components:
-    - terraform-provider-rhcs
+    team: *id041
+    labels: *id042
+    components: *id043
   - name: HCP Private
     prow_job: periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-hcp-private-f3
     gating: false
@@ -5614,19 +4134,13 @@ categories:
     last_failure_date: '2026-12-01'
     failure_classification: ''
     consecutive_failures: 0
-    failing_tests: []
+    failing_tests:
+    - rhcs-e2e-tests
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - terraform-provider-rhcs
-    components:
-    - terraform-provider-rhcs
+    team: *id041
+    labels: *id042
+    components: *id043
   - name: HCP Upgrade Y-Stream
     prow_job: periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-hcp-upgrade-y-f7
     gating: false
@@ -5642,16 +4156,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - terraform-provider-rhcs
-    components:
-    - terraform-provider-rhcs
+    team: *id041
+    labels: *id042
+    components: *id043
   - name: HCP Upgrade Z-Stream
     prow_job: periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-hcp-upgrade-z-f7
     gating: false
@@ -5667,48 +4174,36 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - terraform-provider-rhcs
-    components:
-    - terraform-provider-rhcs
+    team: *id041
+    labels: *id042
+    components: *id043
   - name: STS Advanced
     prow_job: periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-sts-advanced-f3
     gating: false
     informing: false
     pass_count: 0
-    fail_count: 3
-    total: 3
+    fail_count: 4
+    total: 4
     pass_rate: 0
-    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-sts-advanced-f3/2128511111002066944
-    last_failure_date: '2026-12-03'
+    last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-sts-advanced-f3/2129540936894517248
+    last_failure_date: '2026-12-06'
     failure_classification: ''
-    consecutive_failures: 4
-    failing_tests: []
+    consecutive_failures: 5
+    failing_tests:
+    - rhcs-e2e-tests
+    - rhcs-e2e-setup
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - terraform-provider-rhcs
-    components:
-    - terraform-provider-rhcs
+    team: *id041
+    labels: *id042
+    components: *id043
   - name: STS Advanced (Day-1 Negative)
     prow_job: periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-sts-advanced-day1-negative-f7
     gating: false
     informing: false
-    pass_count: 2
+    pass_count: 1
     fail_count: 0
-    total: 2
+    total: 1
     pass_rate: 100
     last_failure_url: ''
     last_failure_date: ''
@@ -5717,16 +4212,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - terraform-provider-rhcs
-    components:
-    - terraform-provider-rhcs
+    team: *id041
+    labels: *id042
+    components: *id043
   - name: STS Classic Full Resources
     prow_job: periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-classic-full-resource-f7
     gating: false
@@ -5742,16 +4230,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - terraform-provider-rhcs
-    components:
-    - terraform-provider-rhcs
+    team: *id041
+    labels: *id042
+    components: *id043
   - name: STS Private
     prow_job: periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-sts-private-f3
     gating: false
@@ -5767,16 +4248,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - terraform-provider-rhcs
-    components:
-    - terraform-provider-rhcs
+    team: *id041
+    labels: *id042
+    components: *id043
   - name: STS Private (Day-1 Negative)
     prow_job: periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-sts-private-day1-negative-f7
     gating: false
@@ -5792,16 +4266,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - terraform-provider-rhcs
-    components:
-    - terraform-provider-rhcs
+    team: *id041
+    labels: *id042
+    components: *id043
   - name: STS Shared VPC
     prow_job: periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-sts-shared-vpc-f3
     gating: false
@@ -5814,19 +4281,13 @@ categories:
     last_failure_date: '2026-12-01'
     failure_classification: ''
     consecutive_failures: 0
-    failing_tests: []
+    failing_tests:
+    - rhcs-e2e-tests
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - terraform-provider-rhcs
-    components:
-    - terraform-provider-rhcs
+    team: *id041
+    labels: *id042
+    components: *id043
   - name: STS Upgrade Y-Stream
     prow_job: periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-sts-upgrade-y-f7
     gating: false
@@ -5842,16 +4303,9 @@ categories:
     failing_tests: []
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - terraform-provider-rhcs
-    components:
-    - terraform-provider-rhcs
+    team: *id041
+    labels: *id042
+    components: *id043
   - name: STS Upgrade Z-Stream
     prow_job: periodic-ci-terraform-redhat-terraform-provider-rhcs-main-e2e-rosa-sts-upgrade-z-f7
     gating: false
@@ -5864,16 +4318,10 @@ categories:
     last_failure_date: '2026-12-02'
     failure_classification: ''
     consecutive_failures: 1
-    failing_tests: []
+    failing_tests:
+    - rhcs-e2e-tests
     failure_summary: ''
     diagnosis: ''
-    team:
-      id: a23288d3-e663-4c68-8580-ce719fc78cfc
-      name: ROSA CLI/Terraform
-      slack_channel: ocm-qe-prow-ci-jobs
-      slack_alias: rosa-cli-tf-team
-    labels:
-    - ci-failure
-    - terraform-provider-rhcs
-    components:
-    - terraform-provider-rhcs
+    team: *id041
+    labels: *id042
+    components: *id043
