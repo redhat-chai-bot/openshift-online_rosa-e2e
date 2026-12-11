@@ -1,5 +1,5 @@
 report_date: '2026-12-11'
-generated_at: '2026-12-11T15:33:22.883356Z'
+generated_at: '2026-12-11T15:47:18.560498Z'
 overall_pass_rate: -1
 gating_pass_rate: 51
 non_gating_pass_rate: -1
@@ -578,9 +578,9 @@ categories:
     components: []
 - id: rosa-e2e-int
   name: ROSA E2E INT
-  pass_rate: 62
-  trend: degrading
-  health: yellow
+  pass_rate: null
+  trend: unavailable
+  health: white
   jobs:
   - name: HCP 4.20
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-periodics-rosa-hcp-e2e-integration-stable-4-20
@@ -678,7 +678,7 @@ categories:
     components: []
 - id: rosa-cx-e2e
   name: ROSA CX E2E
-  pass_rate: 100
+  pass_rate: -1
   trend: unavailable
   health: green
   jobs:
@@ -1118,7 +1118,7 @@ categories:
     components: []
 - id: ocm-fvt-hcp-stg
   name: OCM FVT HCP STG
-  pass_rate: 42
+  pass_rate: -1
   trend: unavailable
   health: yellow
   jobs:
@@ -1820,9 +1820,9 @@ categories:
     - clusters-service
 - id: ocm-fvt-hcp-int
   name: OCM FVT HCP INT
-  pass_rate: 27
-  trend: degrading
-  health: red
+  pass_rate: null
+  trend: unavailable
+  health: white
   jobs:
   - name: HCP Autonode
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-hcp-integration-ocm-fvt-periodic-cs-rosa-hcp-autonode-integration-main
@@ -2330,9 +2330,9 @@ categories:
     - clusters-service
 - id: ocm-fvt-classic-int
   name: OCM FVT Classic INT
-  pass_rate: 43
-  trend: degrading
-  health: yellow
+  pass_rate: null
+  trend: unavailable
+  health: white
   jobs:
   - name: STS AD
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-rosa-classic-integration-ocm-fvt-periodic-cs-rosa-sts-ad-integration-main
@@ -2523,7 +2523,7 @@ categories:
     pass_count: 1
     fail_count: 7
     total: 8
-    pass_rate: 12
+    pass_rate: 13
     last_failure_url: https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osd-gcp-staging-ocm-fvt-periodic-cs-osd-gcp-wif-sv-staging-main/2131313296240807936
     last_failure_date: '2026-12-11'
     failure_classification: ''
@@ -2625,9 +2625,9 @@ categories:
     - clusters-service
 - id: ocm-fvt-osdfm-int
   name: OCM FVT OSDFM INT
-  pass_rate: 100
-  trend: improving
-  health: green
+  pass_rate: null
+  trend: unavailable
+  health: white
   jobs:
   - name: OSDFM Basic Periodic
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-ocm-fvt-osdfm-integration-ocm-fvt-periodic-osdfm-basic-periodic-integration
@@ -2727,9 +2727,9 @@ categories:
     - osd-fleet-manager
 - id: hypershift-ci
   name: HyperShift CI
-  pass_rate: 42
+  pass_rate: 83
   trend: degrading
-  health: yellow
+  health: green
   jobs:
   - name: INT HCP 4.22
     prow_job: periodic-ci-openshift-online-rosa-e2e-main-hypershift-ci-rosa-hcp-e2e-integration-stable-4-22
